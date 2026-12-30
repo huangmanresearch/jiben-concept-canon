@@ -1,0 +1,368 @@
+key,sense_id,slug,pid,revision,edition,zh,en,label,label_en,domain,domain_en,role,anchor
+ATTEMPT-FLUX,sense:ATTEMPT-FLUX,attempt-flux,,2,3.0.0,尝试通量,attempt throughput,本批审定用名,Term approved for this edition,主体与智能,Agency and intelligence,时间量·实际尝试,en-attempt-flux
+CORE-ACTIVE,sense:CORE-ACTIVE,core-active,,2,3.0.0,当前活跃配置,the configuration executable now,释义,Explanatory gloss,载体与组织,Carriers and organization,时点状态,en-core-active
+CORE-ANCHOR,sense:CORE-ANCHOR,core-anchor,,2,3.0.0,非平凡结构识别,testing a structural interpretation against independent anchors,释义,Explanatory gloss,数学与方法,Mathematics and methods,识别判据,en-core-anchor
+CORE-CERT,sense:CORE-CERT,core-cert,,2,3.0.0,接口证书互补性,nondecreasing marginal weight of completed interface certificates,释义,Explanatory gloss,数学与方法,Mathematics and methods,集合函数性质,en-core-cert
+CORE-DISPOSE,sense:CORE-DISPOSE,core-dispose,,2,3.0.0,自由弃置（可达域）,the option to leave additions unused without burdening old paths,释义,Explanatory gloss,数学与方法,Mathematics and methods,路径条件,en-core-dispose
+CORE-FEASIBLE,sense:CORE-FEASIBLE,core-feasible,,2,3.0.0,召回可行性,being able to complete reconstruction under present constraints,释义,Explanatory gloss,解蔽与知识,Disclosure and knowledge,现实可行条件,en-core-feasible
+CORE-OCC,sense:CORE-OCC,core-occ,,2,3.0.0,现实事件,a particular occurrence in physical history,释义,Explanatory gloss,本体与存在,Ontology and existence,事件,en-core-occ
+CORE-RECALL,sense:CORE-RECALL,core-recall,,2,3.0.0,实际召回,a reconstruction carried out with execution evidence,释义,Explanatory gloss,解蔽与知识,Disclosure and knowledge,执行事件,en-core-recall
+DRC-GENERAL,sense:DRC-GENERAL,drc-general,,1,3.0.0,定向实现能力,Directed Realization Capacity,研究用名,Research term,主体与智能,Agency and intelligence,桥接概念·条件能力,en-drc-general
+ECON-COMP,sense:ECON-COMP,econ-comp,,2,3.0.0,概率赔偿期望,expected discounted recovery on a paid investment,释义,Explanatory gloss,学科概念,Disciplinary concepts,经济学·事前判据,en-econ-comp
+ECON-CREDIT,sense:ECON-CREDIT,econ-credit,,2,3.0.0,信用（探索融资）,using future income to fund present research,释义,Explanatory gloss,学科概念,Disciplinary concepts,学科专属概念·跨期安排,en-econ-credit
+ECON-EQUIL,sense:ECON-EQUIL,econ-equil,,2,3.0.0,均衡的再生产条件,conditions for renewing the inputs that sustain market clearing,释义,Explanatory gloss,学科概念,Disciplinary concepts,经济学·跨期条件,en-econ-equil
+ECON-OUTPUT,sense:ECON-OUTPUT,econ-output,,2,3.0.0,生产已有产品的效率,efficiency in delivering established products,释义,Explanatory gloss,学科概念,Disciplinary concepts,经济学·效率比较,en-econ-output
+GENERATION,sense:GENERATION,generation,,2,3.0.0,生成,the causal formation of a result,释义,Explanatory gloss,组合与现实生成,Composition and realization,过程概念·因果过程,en-generation
+HIS-ALIK,sense:HIS-ALIK,his-alik,,2,3.0.0,ALIK 相位次序,phase ordering after a major technological shock,释义,Explanatory gloss,学科概念,Disciplinary concepts,历史学·模型中的次序概念,en-his-alik
+HIS-COMPRESS,sense:HIS-COMPRESS,his-compress,,2,3.0.0,历史过程压缩,a falling share of prior search that successors must repeat,释义,Explanatory gloss,学科概念,Disciplinary concepts,历史学·相对耗费,en-his-compress
+HIS-EARLY,sense:HIS-EARLY,his-early,,2,3.0.0,试错前移,screening out failures before wider exposure,释义,Explanatory gloss,学科概念,Disciplinary concepts,机制概念·选择过程,en-his-early
+HIS-ENDOG,sense:HIS-ENDOG,his-endog,,3,3.0.0,生成条件内生化,bringing a necessary condition under an organization's own control,释义,Explanatory gloss,学科概念,Disciplinary concepts,历史学·条件变迁,en-his-endog
+HIS-HBOM,sense:HIS-HBOM,his-hbom,,2,3.0.0,HBOM 权力截面,a snapshot of power across two divisions of control,释义,Explanatory gloss,学科概念,Disciplinary concepts,历史学·宏观结构概念,en-his-hbom
+HIS-IMPORT,sense:HIS-IMPORT,his-import,,2,3.0.0,跨域传入,arrival through a traceable chain across domains,释义,Explanatory gloss,学科概念,Disciplinary concepts,历史学·来源关系,en-his-import
+HIS-RESTORE,sense:HIS-RESTORE,his-restore,,2,3.0.0,现实能力重建,regaining operational capacity after an interruption,释义,Explanatory gloss,学科概念,Disciplinary concepts,操作性概念·历史过程,en-his-restore
+HIS-SAVE,sense:HIS-SAVE,his-save,,2,3.0.0,知识保存,what can be recovered from surviving records,释义,Explanatory gloss,学科概念,Disciplinary concepts,操作性概念·历史判断,en-his-save
+HIS-TEST,sense:HIS-TEST,his-test,,2,3.0.0,因果八鉴,eight checks on historical causal explanations,释义,Explanatory gloss,学科概念,Disciplinary concepts,历史学·解释审查方法,en-his-test
+HIS-TRANSFER,sense:HIS-TRANSFER,his-transfer,,2,3.0.0,进化代价转移,changes in who bears the cost of learning from failure,释义,Explanatory gloss,学科概念,Disciplinary concepts,桥接概念·负担变化,en-his-transfer
+IDENTITY,sense:IDENTITY,identity,,3,3.0.0,同一性,when two realizations count as the same,释义,Explanatory gloss,本体与存在,Ontology and existence,操作性概念·等同关系,en-identity
+INTEL,sense:INTEL,intel,,3,3.0.0,智能,the capacity to solve concrete problems,释义,Explanatory gloss,主体与智能,Agency and intelligence,操作性概念·能力,en-intel
+KNOW,sense:KNOW,know,,2,3.0.0,因果知识,a reproducible causal specification,释义,Explanatory gloss,解蔽与知识,Disclosure and knowledge,基础概念候选·因果规定,en-know
+M14-EXEC,sense:M14-EXEC,m14-exec,,3,3.0.0,可执行策略路径律,the path law induced by an executable policy,释义,Explanatory gloss,数学与方法,Mathematics and methods,概率律,en-m14-exec
+M14-HIST,sense:M14-HIST,m14-hist,,2,3.0.0,实际历史路径律,the probability law of the historical path process,释义,Explanatory gloss,数学与方法,Mathematics and methods,概率律,en-m14-hist
+MAT-CARD,sense:MAT-CARD,mat-card,,2,3.0.0,能力测度对象卡,the specification fixing a capability comparison,释义,Explanatory gloss,数学与方法,Mathematics and methods,模型条件·测量规格,en-mat-card
+MAT-DOWN,sense:MAT-DOWN,mat-down,,2,3.0.0,能力下集,a downward-closed set of performance guarantees,释义,Explanatory gloss,数学与方法,Mathematics and methods,数学概念·偏序下集,en-mat-down
+MAT-POLICY,sense:MAT-POLICY,mat-policy,,2,3.0.0,同信息策略保持,preservation of an executable policy under the same information,释义,Explanatory gloss,数学与方法,Mathematics and methods,策略判据,en-mat-policy
+MAT-REGEN,sense:MAT-REGEN,mat-regen,,1,3.0.0,非平凡再生策略（双域模型）,a policy with a positive chance of attempting regeneration from one live domain,释义,Explanatory gloss,数学与方法,Mathematics and methods,操作性概念·模型策略,en-mat-regen
+MAT-RESOURCE,sense:MAT-RESOURCE,mat-resource,,2,3.0.0,资源条件覆盖,the share of tasks successfully completed within cost and time limits,释义,Explanatory gloss,数学与方法,Mathematics and methods,操作性概念·覆盖比例,en-mat-resource
+MAT-VIAB,sense:MAT-VIAB,mat-viab,,2,3.0.0,鲁棒可行核,initial states from which one policy maintains feasibility against all allowed disturbances,释义,Explanatory gloss,数学与方法,Mathematics and methods,模型条件·初始状态集,en-mat-viab
+MAT-WEIGHT,sense:MAT-WEIGHT,mat-weight,,2,3.0.0,加权覆盖,the weighted share of successful tasks,释义,Explanatory gloss,数学与方法,Mathematics and methods,操作性概念·加权比例,en-mat-weight
+MET-COST,sense:MET-COST,met-cost,,1,3.0.0,完整成本（过程比较）,all costs over the relevant interval with payment timing preserved,释义,Explanatory gloss,数学与方法,Mathematics and methods,跨期核算判据,en-met-cost
+MET-JOINT,sense:MET-JOINT,met-joint,,2,3.0.0,同单资格（G39）,eligibility requiring payment and activation on the same accepted order,释义,Explanatory gloss,数学与方法,Mathematics and methods,模型判据,en-met-joint
+N-NOISE,sense:N-NOISE,n-noise,,2,3.0.0,搜索扰动,search disturbance,研究用名,Research term,数学与方法,Mathematics and methods,操作性概念·扰动,en-n-noise
+N-PLATFORM,sense:N-PLATFORM,n-platform,,2,3.0.0,科技平台,technology platform,研究用名,Research term,组合与现实生成,Composition and realization,派生概念·条件包,en-n-platform
+OUT-BOUNDARY,sense:OUT-BOUNDARY,out-boundary,,2,3.0.0,边界（生成判据）,conditions taken as given in a generative explanation,释义,Explanatory gloss,组合与现实生成,Composition and realization,操作性概念·条件,en-out-boundary
+OUT-COMMON,sense:OUT-COMMON,out-common,,3,3.0.0,共同风险,exposure of several sites to shared failure,释义,Explanatory gloss,目的与存续,Purpose and persistence,桥接概念·风险,en-out-common
+OUT-CONSTRUCT,sense:OUT-CONSTRUCT,out-construct,,2,3.0.0,建构,bringing a generative specification into concrete realization,释义,Explanatory gloss,组合与现实生成,Composition and realization,派生概念·过程,en-out-construct
+OUT-CORRECT,sense:OUT-CORRECT,out-correct,,2,3.0.0,独立纠错能力,ability to detect and correct error on independent grounds,释义,Explanatory gloss,主体与智能,Agency and intelligence,操作性概念·能力,en-out-correct
+OUT-DISPOSE,sense:OUT-DISPOSE,out-dispose,,2,3.0.0,处分权,authority to dispose of resources or rights within a defined scope,释义,Explanatory gloss,主体与智能,Agency and intelligence,桥接概念·权限,en-out-dispose
+OUT-DRIFT,sense:OUT-DRIFT,out-drift,,1,3.0.0,中性漂移,random changes in the frequency of selectively equivalent variants,释义,Explanatory gloss,进化与能力,Evolution and capacity,派生概念·过程,en-out-drift
+OUT-EQUIV,sense:OUT-EQUIV,out-equiv,,1,3.0.0,等效求解,solving the same problem through a different process,释义,Explanatory gloss,解蔽与知识,Disclosure and knowledge,操作性概念·过程,en-out-equiv
+OUT-FUNCTION,sense:OUT-FUNCTION,out-function,,2,3.0.0,功能等效,interchangeability for a stipulated task,释义,Explanatory gloss,本体与存在,Ontology and existence,派生概念·关系,en-out-function
+OUT-FUSION,sense:OUT-FUSION,out-fusion,,3,3.0.0,利益融合,full alignment of interests within a common undertaking,释义,Explanatory gloss,目的与存续,Purpose and persistence,派生概念·关系,en-out-fusion
+OUT-GROUND,sense:OUT-GROUND,out-ground,,1,3.0.0,本体论奠基,how facts obtain in virtue of more fundamental facts,释义,Explanatory gloss,本体与存在,Ontology and existence,桥接概念·关系,en-out-ground
+OUT-MAINT,sense:OUT-MAINT,out-maint,,2,3.0.0,自我维持,renewing the conditions of one’s own activity,释义,Explanatory gloss,主体与智能,Agency and intelligence,派生概念·过程,en-out-maint
+OUT-OPTION,sense:OUT-OPTION,out-option,,1,3.0.0,后继者选择价值,value of preserving successors’ options and grounds for judgment,释义,Explanatory gloss,目的与存续,Purpose and persistence,桥接概念·评价,en-out-option
+OUT-PROP,sense:OUT-PROP,out-prop,,2,3.0.0,具体命题的形成,the formation of a determinate proposition in an actual organization,释义,Explanatory gloss,解蔽与知识,Disclosure and knowledge,形成判据,en-out-prop
+OUT-REP,sense:OUT-REP,out-rep,,2,3.0.0,代表权,legitimate authority to decide on another’s behalf,释义,Explanatory gloss,主体与智能,Agency and intelligence,桥接概念·资格,en-out-rep
+OUT-SYMM,sense:OUT-SYMM,out-symm,,2,3.0.0,有号作用的最大对称部分,the largest attainable range admitting opposite effects,释义,Explanatory gloss,数学与方法,Mathematics and methods,派生概念·集合,en-out-symm
+OUT-TARGET,sense:OUT-TARGET,out-target,,3,3.0.0,目标（生成判据）,the result or capacity a generative account must explain,释义,Explanatory gloss,组合与现实生成,Composition and realization,操作性概念·判定对象,en-out-target
+OUT-TOTAL,sense:OUT-TOTAL,out-total,,2,3.0.0,宇宙历时总科技体,the universe as an organized whole across actual history,释义,Explanatory gloss,本体与存在,Ontology and existence,派生概念·整体,en-out-total
+OUT-VALUE,sense:OUT-VALUE,out-value,,2,3.0.0,价值理性,the basis for deciding what is worth pursuing,释义,Explanatory gloss,目的与存续,Purpose and persistence,原始概念候选·评价,en-out-value
+PHI-DUTY,sense:PHI-DUTY,phi-duty,,2,3.0.0,积极改进委托下的合格办法,a qualifying means of fulfilling a mandate to improve,释义,Explanatory gloss,学科概念,Disciplinary concepts,规范判据,en-phi-duty
+PHI-FIRST,sense:PHI-FIRST,phi-first,,2,3.0.0,第一因（长程方向义）,a cause of directional change in long-run possibilities,释义,Explanatory gloss,学科概念,Disciplinary concepts,原因类型,en-phi-first
+PHI-GAIN,sense:PHI-GAIN,phi-gain,,2,3.0.0,解释增量,what a theory adds on unfamiliar tasks,释义,Explanatory gloss,学科概念,Disciplinary concepts,操作性概念·比较标准,en-phi-gain
+PHI-LOCK,sense:PHI-LOCK,phi-lock,,2,3.0.0,秩序锁定,preservation of a causal response across specified changes,释义,Explanatory gloss,学科概念,Disciplinary concepts,哲学·因果关系,en-phi-lock
+PHI-MERGE,sense:PHI-MERGE,phi-merge,,2,3.0.0,一次交付的记录合并,merging histories for exact one-way communication,释义,Explanatory gloss,学科概念,Disciplinary concepts,哲学·信息保留判据,en-phi-merge
+PHI-NECESSARY,sense:PHI-NECESSARY,phi-necessary,,2,3.0.0,生成路径必要性,necessity across all admissible routes to an outcome,释义,Explanatory gloss,学科概念,Disciplinary concepts,全称因果判据,en-phi-necessary
+PHI-NEUTRAL,sense:PHI-NEUTRAL,phi-neutral,,2,3.0.0,整体中立性,absence of an axiomatic preference for any species,释义,Explanatory gloss,目的与存续,Purpose and persistence,哲学·评价边界,en-phi-neutral
+PHI-PRIOR,sense:PHI-PRIOR,phi-prior,,2,3.0.0,构成上的优先性,priority in what makes a capacity possible,释义,Explanatory gloss,学科概念,Disciplinary concepts,哲学·解释关系,en-phi-prior
+PHYS-DEGENERACY,sense:PHYS-DEGENERACY,phys-degeneracy,,1,3.0.0,广义物理简并,physical degeneracy in the broad sense,本批审定用名,Term approved for this edition,数学与方法,Mathematics and methods,路线条件·物理可行性,en-phys-degeneracy
+POL-ADMIN,sense:POL-ADMIN,pol-admin,,2,3.0.0,行政能力（国家）,a state's capacity to process and correct cases,释义,Explanatory gloss,学科概念,Disciplinary concepts,能力分量,en-pol-admin
+POL-AUTH,sense:POL-AUTH,pol-auth,,2,3.0.0,事实权威,acceptance of directives as grounds for action,释义,Explanatory gloss,学科概念,Disciplinary concepts,政治学·指令与行动关系,en-pol-auth
+POL-BELIEF,sense:POL-BELIEF,pol-belief,,2,3.0.0,合法性信念,belief that a specified ruler is entitled to govern,释义,Explanatory gloss,学科概念,Disciplinary concepts,学科专属概念·信念,en-pol-belief
+POL-CHECK,sense:POL-CHECK,pol-check,,2,3.0.0,权力的独立检验,independent scrutiny of an exercise of power,释义,Explanatory gloss,学科概念,Disciplinary concepts,制度判据,en-pol-check
+POL-COERCE,sense:POL-COERCE,pol-coerce,,2,3.0.0,强制（政治作用）,altering the cost of holding to a judgment,释义,Explanatory gloss,学科概念,Disciplinary concepts,作用机制,en-pol-coerce
+POL-COMMIT,sense:POL-COMMIT,pol-commit,,2,3.0.0,承诺能力（国家）,a state's capacity to sustain enforceable commitments across time,释义,Explanatory gloss,学科概念,Disciplinary concepts,能力分量,en-pol-commit
+POL-COORD,sense:POL-COORD,pol-coord,,2,3.0.0,协调能力（国家）,a state's ability to complete joint tasks across agencies,释义,Explanatory gloss,学科概念,Disciplinary concepts,能力分量,en-pol-coord
+POL-ENFORCE,sense:POL-ENFORCE,pol-enforce,,2,3.0.0,强制能力（国家）,a state's sustained ability to enforce constraints,释义,Explanatory gloss,学科概念,Disciplinary concepts,能力分量,en-pol-enforce
+POL-EXTERNAL,sense:POL-EXTERNAL,pol-external,,2,3.0.0,对外能力（国家）,a state's ability to meet obligations under external constraints,释义,Explanatory gloss,学科概念,Disciplinary concepts,能力分量,en-pol-external
+POL-FACT,sense:POL-FACT,pol-fact,,2,3.0.0,事实能力（政治判断）,practical capacity to perform a specified task,释义,Explanatory gloss,学科概念,Disciplinary concepts,能力判据,en-pol-fact
+POL-JUST,sense:POL-JUST,pol-just,,2,3.0.0,规范正当性,the adequacy of reasons offered to those bound,释义,Explanatory gloss,学科概念,Disciplinary concepts,学科专属概念·规范判断,en-pol-just
+POL-PERSUADE,sense:POL-PERSUADE,pol-persuade,,2,3.0.0,说服（政治作用）,changing another person's judgment through reasons,释义,Explanatory gloss,学科概念,Disciplinary concepts,作用机制,en-pol-persuade
+POL-POWER,sense:POL-POWER,pol-power,,2,3.0.0,权力,a party's ability to change another's important options or enforce a contested decision,释义,Explanatory gloss,学科概念,Disciplinary concepts,政治学·定向关系,en-pol-power
+POL-REPAIR,sense:POL-REPAIR,pol-repair,,2,3.0.0,共同体纠错能力,a community's capacity for repeated correction,释义,Explanatory gloss,学科概念,Disciplinary concepts,政治学·组织能力,en-pol-repair
+POL-REVENUE,sense:POL-REVENUE,pol-revenue,,2,3.0.0,征取能力（国家）,"resources a state can identify, collect and transfer",释义,Explanatory gloss,学科概念,Disciplinary concepts,能力分量,en-pol-revenue
+POL-STATE,sense:POL-STATE,pol-state,,2,3.0.0,国家能力,what a state can accomplish under specified conditions,释义,Explanatory gloss,学科概念,Disciplinary concepts,政治学·多维能力,en-pol-state
+POL-VALID,sense:POL-VALID,pol-valid,,2,3.0.0,法制有效性,whether an act satisfies the governing rules,释义,Explanatory gloss,学科概念,Disciplinary concepts,学科专属概念·规则判断,en-pol-valid
+PR-AUTON,sense:PR-AUTON,pr-auton,,2,3.0.0,强自主性,a technological system reshaping the conditions of future choice,释义,Explanatory gloss,主体与智能,Agency and intelligence,派生概念·能力,en-pr-auton
+PR-BOUND,sense:PR-BOUND,pr-bound,,2,3.0.0,认识边界,limits of what a situated knower can establish,释义,Explanatory gloss,解蔽与知识,Disclosure and knowledge,派生概念·限制,en-pr-bound
+PR-COMMONS,sense:PR-COMMONS,pr-commons,,2,3.0.0,天然公域,knowledge repeatedly usable outside its original control,释义,Explanatory gloss,学科概念,Disciplinary concepts,桥接概念·共享范围,en-pr-commons
+PR-COV,sense:PR-COV,pr-cov,,2,3.0.0,科技知识的协变性,preservation of generative relations under translation between knowledge systems,释义,Explanatory gloss,解蔽与知识,Disclosure and knowledge,桥接概念·关系,en-pr-cov
+PR-DEBT,sense:PR-DEBT,pr-debt,,2,3.0.0,消费黑洞（净借入义）,a net borrower sustaining purchases of surplus output,释义,Explanatory gloss,学科概念,Disciplinary concepts,学科专属概念·经济角色,en-pr-debt
+PR-DEMAND,sense:PR-DEMAND,pr-demand,,2,3.0.0,消费黑洞（探索需求义）,open-ended resource needs of research,释义,Explanatory gloss,学科概念,Disciplinary concepts,学科专属概念·需求机制,en-pr-demand
+PR-DIRSOURCE,sense:PR-DIRSOURCE,pr-dirsource,,2,3.0.0,自主长程方向源,what can independently open or redirect a long-run path,释义,Explanatory gloss,进化与能力,Evolution and capacity,桥接概念·因果角色,en-pr-dirsource
+PR-ENDOW,sense:PR-ENDOW,pr-endow,,2,3.0.0,原始资源禀赋,resources counted once at their origin,释义,Explanatory gloss,元生成与宇宙结构,Metageneration and cosmic structure,操作性概念·资源量,en-pr-endow
+PR-EXEC,sense:PR-EXEC,pr-exec,,2,3.0.0,执行事件,one occasion on which a procedure is carried out,释义,Explanatory gloss,组合与现实生成,Composition and realization,派生概念·事件类型,en-pr-exec
+PR-FIRST,sense:PR-FIRST,pr-first,,2,3.0.0,首次需要,the first need to respond to a distinct contingency,释义,Explanatory gloss,数学与方法,Mathematics and methods,模型条件·事件计数,en-pr-first
+PR-INDEX,sense:PR-INDEX,pr-index,,3,3.0.0,自主指数,choice uncertainty removed at a given decision step,释义,Explanatory gloss,数学与方法,Mathematics and methods,操作性概念·尺度,en-pr-index
+PR-INVAR,sense:PR-INVAR,pr-invar,,2,3.0.0,时空不变性,a generative relation that holds across places and times,释义,Explanatory gloss,本体与存在,Ontology and existence,基础概念候选·性质,en-pr-invar
+PR-MISMATCH,sense:PR-MISMATCH,pr-mismatch,,2,3.0.0,利润错配,a gap between social benefits and funding for renewal,释义,Explanatory gloss,学科概念,Disciplinary concepts,学科专属概念·分配关系,en-pr-mismatch
+PR-NATURE,sense:PR-NATURE,pr-nature,,2,3.0.0,自然界的方法,how nature retains alternatives in light of outcomes,释义,Explanatory gloss,复制与传递,Replication and transmission,派生概念·组织机制,en-pr-nature
+PR-OV,sense:PR-OV,pr-ov,,3,3.0.0,接口期权价值,the change in marginal contribution under future arrivals,释义,Explanatory gloss,数学与方法,Mathematics and methods,数学概念·期望差,en-pr-ov
+PR-PAIR,sense:PR-PAIR,pr-pair,,2,3.0.0,生成作用的对称性,opposite attainable effects under the same constraints,释义,Explanatory gloss,数学与方法,Mathematics and methods,操作性概念·集合性质,en-pr-pair
+PR-REDEEM,sense:PR-REDEEM,pr-redeem,,2,3.0.0,货币的最终兑现主体,the system sustaining redemption in goods and services,释义,Explanatory gloss,学科概念,Disciplinary concepts,桥接概念·组织角色,en-pr-redeem
+PR-RESERVE,sense:PR-RESERVE,pr-reserve,,2,3.0.0,启动储备（双路接续）,resources set aside before a two-successor production cycle,释义,Explanatory gloss,数学与方法,Mathematics and methods,模型条件·资源量,en-pr-reserve
+PR-SCI,sense:PR-SCI,pr-sci,,2,3.0.0,科学,methods of investigating regularities in the universe,释义,Explanatory gloss,解蔽与知识,Disclosure and knowledge,桥接概念·研究活动,en-pr-sci
+PR-SCIENTIFIC,sense:PR-SCIENTIFIC,pr-scientific,,2,3.0.0,科学性,how well a method withstands specified tests,释义,Explanatory gloss,数学与方法,Mathematics and methods,操作性概念·方法性质,en-pr-scientific
+PR-TIE,sense:PR-TIE,pr-tie,,3,3.0.0,简并（方案选择）,distinct alternatives tied for the optimum,释义,Explanatory gloss,数学与方法,Mathematics and methods,操作性概念·关系,en-pr-tie
+PR-TRIAL,sense:PR-TRIAL,pr-trial,,2,3.0.0,试验可达性,whether an experiment can be started within available means,释义,Explanatory gloss,数学与方法,Mathematics and methods,操作性概念·可行性,en-pr-trial
+PR-ZEROERROR,sense:PR-ZEROERROR,pr-zeroerror,,2,3.0.0,两操作零错判条件,perfect discrimination of two operations from a single noisy reading,释义,Explanatory gloss,数学与方法,Mathematics and methods,操作性概念·判别条件,en-pr-zeroerror
+PURPOSE,sense:PURPOSE,purpose,,3,3.0.0,目的,an outcome sought by a subject,释义,Explanatory gloss,目的与存续,Purpose and persistence,原始概念候选·评价规定,en-purpose
+REACH,sense:REACH,reach,,2,3.0.0,现实可达域,outcomes attainable along feasible paths,释义,Explanatory gloss,数学与方法,Mathematics and methods,操作性概念·集合,en-reach
+RECORD-MEDIUM,sense:RECORD-MEDIUM,record-medium,,2,3.0.0,记录介质,a medium that retains a readable record,释义,Explanatory gloss,解蔽与知识,Disclosure and knowledge,记录的物质支撑,en-record-medium
+RES-AGG,sense:RES-AGG,res-agg,,2,3.0.0,跨层评价资料充分性,sufficiency of lower-level evaluations and structural data for a higher-level assessment,释义,Explanatory gloss,跨学科概念,Interdisciplinary concepts,桥接概念·判据,en-res-agg
+RES-BARRIER,sense:RES-BARRIER,res-barrier,,1,3.0.0,屏障（非消耗配方）,set of tool types that cannot be restored once entirely lost,释义,Explanatory gloss,数学与方法,Mathematics and methods,派生概念·集合,en-res-barrier
+RES-COMMON-ACT,sense:RES-COMMON-ACT,res-common-act,,2,3.0.0,共同可行干预,one intervention that qualifies in every state compatible with an observation,释义,Explanatory gloss,数学与方法,Mathematics and methods,操作性概念·行动判据,en-res-common-act
+RES-FIELD,sense:RES-FIELD,res-field,,3,3.0.0,学科独立性判据,test for a distinct explanatory task warranting a discipline,释义,Explanatory gloss,跨学科概念,Interdisciplinary concepts,操作性概念·分类判据,en-res-field
+RES-HAND,sense:RES-HAND,res-hand,,2,3.0.0,接班效应,effect of a rule commitment on the probability of qualifying as successor,释义,Explanatory gloss,数学与方法,Mathematics and methods,操作性概念·因果效应,en-res-hand
+RES-HOLDOUT,sense:RES-HOLDOUT,res-holdout,,2,3.0.0,留出评分,scoring predictions on observations withheld from calibration,释义,Explanatory gloss,数学与方法,Mathematics and methods,操作性概念·检验程序,en-res-holdout
+RES-LATE,sense:RES-LATE,res-late,,2,3.0.0,晚期消融效应,service lost by removing a function after succession,释义,Explanatory gloss,数学与方法,Mathematics and methods,操作性概念·因果效应,en-res-late
+RES-PAIRED,sense:RES-PAIRED,res-paired,,2,3.0.0,正研发披露配对比例,share of treated firms reporting positive R&D both before and after intervention among treated firms reporting a positive amount at least once in the observation window,释义,Explanatory gloss,学科概念,Disciplinary concepts,观测口径,en-res-paired
+RES-PROFILE,sense:RES-PROFILE,res-profile,,2,3.0.0,画像,task-specific specification of what a description preserves,释义,Explanatory gloss,数学与方法,Mathematics and methods,桥接概念·描述规格,en-res-profile
+RES-QUOT,sense:RES-QUOT,res-quot,,2,3.0.0,偏运算的商上可定义性（忠实反映定义域）,ability to evaluate a partial operation faithfully on equivalence classes,释义,Explanatory gloss,数学与方法,Mathematics and methods,派生概念·相容条件,en-res-quot
+RES-RESULT-MAP,sense:RES-RESULT-MAP,res-result-map,,1,3.0.0,跨层联合结果映射,mapping complete joint outcomes to another level of evaluation,释义,Explanatory gloss,跨学科概念,Interdisciplinary concepts,桥接概念·结果核,en-res-result-map
+RES-RETAIN,sense:RES-RETAIN,res-retain,,2,3.0.0,选择性保留,retaining a new result on the basis of information available before the next task,释义,Explanatory gloss,数学与方法,Mathematics and methods,操作性概念·决策规则,en-res-retain
+RES-SOURCE,sense:RES-SOURCE,res-source,,2,3.0.0,继承来源增益,net gain attributable to obtaining a rule from a predecessor,释义,Explanatory gloss,数学与方法,Mathematics and methods,操作性概念·因果效应,en-res-source
+RES-STATE-MAP,sense:RES-STATE-MAP,res-state-map,,1,3.0.0,跨层状态转移相容性,agreement of state laws under projection and time evolution,释义,Explanatory gloss,跨学科概念,Interdisciplinary concepts,桥接概念·状态核判据,en-res-state-map
+RES-SWITCH,sense:RES-SWITCH,res-switch,,1,3.0.0,换版投影相容性,preservation of projected transitions across a change of version,释义,Explanatory gloss,数学与方法,Mathematics and methods,操作性概念·相容条件,en-res-switch
+RESOURCE-INPUT,sense:RESOURCE-INPUT,resource-input,,1,3.0.0,非工具资源投入,resource inputs outside the tool account,释义,Explanatory gloss,组合与现实生成,Composition and realization,资源流与条件,en-resource-input
+SOC-ACCESS,sense:SOC-ACCESS,soc-access,,2,3.0.0,成员经由关系调用,access to another person's service through a relationship,释义,Explanatory gloss,学科概念,Disciplinary concepts,社会学·服务取得关系,en-soc-access
+SOC-CATCH,sense:SOC-CATCH,soc-catch,,2,3.0.0,个体赶上群体（任务义）,one recipient matching prior group performance on a task,释义,Explanatory gloss,学科概念,Disciplinary concepts,比较判据,en-soc-catch
+SOC-DOMAIN,sense:SOC-DOMAIN,soc-domain,,2,3.0.0,社会支持域,the range of social arrangements under specified constraints,释义,Explanatory gloss,学科概念,Disciplinary concepts,社会学·范围辨析,en-soc-domain
+SOC-JOINT,sense:SOC-JOINT,soc-joint,,2,3.0.0,团队联合实现,timely combination of complementary abilities in one task,释义,Explanatory gloss,学科概念,Disciplinary concepts,社会学·协作能力,en-soc-joint
+SOC-POS,sense:SOC-POS,soc-pos,,2,3.0.0,社会位置,a person's place in work and interaction,释义,Explanatory gloss,学科概念,Disciplinary concepts,社会学·关系位置,en-soc-pos
+SOC-REPRO,sense:SOC-REPRO,soc-repro,,2,3.0.0,社会再生产,renewal of the people and relations sustaining social life,释义,Explanatory gloss,学科概念,Disciplinary concepts,社会学·代际过程,en-soc-repro
+SOC-STRATA,sense:SOC-STRATA,soc-strata,,2,3.0.0,机会差别的能力转化,unequal opportunities becoming differences in acquired skill,释义,Explanatory gloss,学科概念,Disciplinary concepts,分层机制,en-soc-strata
+STATE-CHANGE,sense:STATE-CHANGE,state-change,JBT-00001215,2,3.0.0,演化,change of state over time,释义,Explanatory gloss,进化与能力,Evolution and capacity,原始概念候选·过程,en-state-change
+TEL-STANDING,sense:TEL-STANDING,tel-standing,,2,3.0.0,请求受到考虑的资格,standing to have a claim considered,释义,Explanatory gloss,目的与存续,Purpose and persistence,规范关系,en-tel-standing
+CAP,sense:CAP,cap,,2,3.0.0,生成能力,what an agent or system can generate,释义,Explanatory gloss,进化与能力,Evolution and capacity,桥接概念·能力,en-cap
+COMBINE,sense:COMBINE,combine,,3,3.0.0,组合机制,a mechanism that makes component operations work together,释义,Explanatory gloss,组合与现实生成,Composition and realization,派生概念·因果机制,en-combine
+CORE-CLCARD,sense:CORE-CLCARD,core-clcard,,2,3.0.0,固定闭包签名,the fixed setting for a formal closure calculation,释义,Explanatory gloss,数学与方法,Mathematics and methods,数学规格,en-core-clcard
+CORE-LIFT,sense:CORE-LIFT,core-lift,,2,3.0.0,旧路径保留条件,conditions for lifting old executable paths without changing outcomes,释义,Explanatory gloss,数学与方法,Mathematics and methods,充分条件,en-core-lift
+CORE-STORE,sense:CORE-STORE,core-store,,2,3.0.0,本体历史保存,a core attested by a past generation event,释义,Explanatory gloss,解蔽与知识,Disclosure and knowledge,历史性质,en-core-store
+CORE-VERSION,sense:CORE-VERSION,core-version,,2,3.0.0,版本化历史,a history indexed by identity and operator version,释义,Explanatory gloss,解蔽与知识,Disclosure and knowledge,历史集合,en-core-version
+CORE-WITNESS,sense:CORE-WITNESS,core-witness,,2,3.0.0,物理见证,evidence tied to a particular physical occurrence,释义,Explanatory gloss,数学与方法,Mathematics and methods,事件证据,en-core-witness
+EVOLUTION,sense:EVOLUTION,evolution,JBT-00001216,3,3.0.0,进化,heritable change in a lineage,释义,Explanatory gloss,进化与能力,Evolution and capacity,派生概念·谱系过程,en-evolution
+GEN-HIER,sense:GEN-HIER,gen-hier,,3,3.0.0,层级递归,joint problem solving that becomes a unit at another level,释义,Explanatory gloss,主体与智能,Agency and intelligence,派生概念·组织层级,en-gen-hier
+GEN-RECUR,sense:GEN-RECUR,gen-recur,,2,3.0.0,递归生成,generation whose products enter subsequent generation,释义,Explanatory gloss,组合与现实生成,Composition and realization,派生概念·过程,en-gen-recur
+GOAL-AWARENESS,sense:GOAL-AWARENESS,goal-awareness,,2,3.0.0,主动目标意识,the ability to decide whether to maintain or revise one’s goals,释义,Explanatory gloss,主体与智能,Agency and intelligence,目标取舍能力,en-goal-awareness
+HIS-LOCAL,sense:HIS-LOCAL,his-local,,2,3.0.0,本地实际生成,production performed within a specified locality,释义,Explanatory gloss,学科概念,Disciplinary concepts,历史学·生成事件,en-his-local
+HIS-REDISC,sense:HIS-REDISC,his-redisc,,2,3.0.0,独立再发现,independent recovery of a previously attained method,释义,Explanatory gloss,学科概念,Disciplinary concepts,历史学·历史判断,en-his-redisc
+INT-UNIT,sense:INT-UNIT,int-unit,,3,3.0.0,单元生成智能,unit generative intelligence,研究用名,Research term,主体与智能,Agency and intelligence,操作性概念·单元属性,en-int-unit
+LOCAL-INTELLIGENCE-INDEX,sense:LOCAL-INTELLIGENCE-INDEX,local-intelligence-index,,1,3.0.0,局部智能指数,local intelligence index,本批审定用名,Term approved for this edition,主体与智能,Agency and intelligence,相对量·成功概率倍数,en-local-intelligence-index
+MAT-CLOSED,sense:MAT-CLOSED,mat-closed,,1,3.0.0,拓扑闭能力下集,a capability down-set closed in a fixed topology,释义,Explanatory gloss,数学与方法,Mathematics and methods,数学概念·闭下集,en-mat-closed
+MAT-INITVAL,sense:MAT-INITVAL,mat-initval,,2,3.0.0,上层初值的身份可定性,whether identity alone determines an upper-level initial value,释义,Explanatory gloss,数学与方法,Mathematics and methods,操作性概念·赋值条件,en-mat-initval
+MAT-NOW,sense:MAT-NOW,mat-now,,2,3.0.0,当前能力集,the down-set of currently feasible performance,释义,Explanatory gloss,数学与方法,Mathematics and methods,模型条件·表现下集,en-mat-now
+N-ASSIGN,sense:N-ASSIGN,n-assign,,2,3.0.0,赋值,assignment,研究用名,Research term,数学与方法,Mathematics and methods,操作性概念·配置,en-n-assign
+N-COMPAT,sense:N-COMPAT,n-compat,,2,3.0.0,接口兼容度,interface compatibility,研究用名,Research term,组合与现实生成,Composition and realization,操作性概念·候选权重,en-n-compat
+OUT-DELIVERY,sense:OUT-DELIVERY,out-delivery,,2,3.0.0,资源兑现量,amount of a resource actually delivered by a deadline,释义,Explanatory gloss,组合与现实生成,Composition and realization,操作性概念·数量,en-out-delivery
+OUT-END,sense:OUT-END,out-end,,1,3.0.0,内在目的,an outcome sought for its own sake,释义,Explanatory gloss,目的与存续,Purpose and persistence,派生概念·评价,en-out-end
+OUT-MEANS,sense:OUT-MEANS,out-means,,1,3.0.0,工具性目的,an outcome sought for its contribution to a further end,释义,Explanatory gloss,目的与存续,Purpose and persistence,派生概念·评价,en-out-means
+OUT-MULTI,sense:OUT-MULTI,out-multi,,2,3.0.0,多重实现,different ways of realizing one specification,释义,Explanatory gloss,本体与存在,Ontology and existence,派生概念·关系,en-out-multi
+OUT-NOVEL,sense:OUT-NOVEL,out-novel,,1,3.0.0,现实新颖性,what is new in actual history,释义,Explanatory gloss,组合与现实生成,Composition and realization,派生概念·性质,en-out-novel
+OUT-SUFF,sense:OUT-SUFF,out-suff,,1,3.0.0,因果生成充分性,whether a causal organization suffices for generation,释义,Explanatory gloss,组合与现实生成,Composition and realization,派生概念·性质,en-out-suff
+OUT-TOOL,sense:OUT-TOOL,out-tool,,2,3.0.0,工具理性,assessing which means work for a given end,释义,Explanatory gloss,目的与存续,Purpose and persistence,操作性概念·评价,en-out-tool
+POL-CORRUPT,sense:POL-CORRUPT,pol-corrupt,,2,3.0.0,广义政治腐败,abuse of office to suppress a known feasible public benefit,释义,Explanatory gloss,学科概念,Disciplinary concepts,政治学·行为判据,en-pol-corrupt
+POL-COSMIC,sense:POL-COSMIC,pol-cosmic,,2,3.0.0,宇宙代表资格,authority to decide for others in the name of the universe's ultimate purpose,释义,Explanatory gloss,学科概念,Disciplinary concepts,开放的授权问题,en-pol-cosmic
+POL-DOMAIN,sense:POL-DOMAIN,pol-domain,,2,3.0.0,政治支持域,the range of outcomes politically attainable through feasible causal paths,释义,Explanatory gloss,学科概念,Disciplinary concepts,政治学·结果集合,en-pol-domain
+POL-DUAL,sense:POL-DUAL,pol-dual,,3,3.0.0,权力配置的双重作用,the two effects of allocating power,释义,Explanatory gloss,学科概念,Disciplinary concepts,政治学·机制辨析,en-pol-dual
+POL-FIELD,sense:POL-FIELD,pol-field,,3,3.0.0,技本政治学,Jiben Political Science,定名,Established name,学科概念,Disciplinary concepts,学科·研究领域,en-pol-field
+POL-HANDOVER,sense:POL-HANDOVER,pol-handover,,3,3.0.0,实际交权,effective relinquishment and transfer of control,释义,Explanatory gloss,学科概念,Disciplinary concepts,政治学·控制转移,en-pol-handover
+POL-ORDER,sense:POL-ORDER,pol-order,,2,3.0.0,政治秩序,the operative pattern of political relations,释义,Explanatory gloss,学科概念,Disciplinary concepts,政治学·关系结构,en-pol-order
+PR-ACCUM,sense:PR-ACCUM,pr-accum,,2,3.0.0,科技累积,earlier achievements entering later construction,释义,Explanatory gloss,复制与传递,Replication and transmission,派生概念·过程,en-pr-accum
+PR-CALC,sense:PR-CALC,pr-calc,,2,3.0.0,真实物质计算,physical execution of a computation,释义,Explanatory gloss,组合与现实生成,Composition and realization,操作性概念·求解事件,en-pr-calc
+PR-CHAIN,sense:PR-CHAIN,pr-chain,,2,3.0.0,实际生产链,a chain of actual participation in producing successors,释义,Explanatory gloss,组合与现实生成,Composition and realization,派生概念·关系链,en-pr-chain
+PR-COSCALC,sense:PR-COSCALC,pr-coscalc,,2,3.0.0,广义的宇宙计算,physical processes yielding results usable in later generation,释义,Explanatory gloss,元生成与宇宙结构,Metageneration and cosmic structure,派生概念·过程,en-pr-coscalc
+PR-DETERM,sense:PR-DETERM,pr-determ,,2,3.0.0,强科技决定论,the thesis that technology determines long-run historical direction,释义,Explanatory gloss,进化与能力,Evolution and capacity,学说概念·解释立场,en-pr-determ
+PR-DIGITAL,sense:PR-DIGITAL,pr-digital,,2,3.0.0,数字智能,problem-solving capacity implemented through executable digital instructions,释义,Explanatory gloss,主体与智能,Agency and intelligence,派生概念·求解能力,en-pr-digital
+PR-FULLHIST,sense:PR-FULLHIST,pr-fullhist,,2,3.0.0,全历史观,a unified history of generation before and beyond humanity,释义,Explanatory gloss,跨学科概念,Interdisciplinary concepts,桥接概念·历史观,en-pr-fullhist
+PR-MULTI,sense:PR-MULTI,pr-multi,,2,3.0.0,泛源涌现性,the possibility of multiple origins for one technique,释义,Explanatory gloss,组合与现实生成,Composition and realization,派生概念·路径性质,en-pr-multi
+PR-QUAL,sense:PR-QUAL,pr-qual,,2,3.0.0,生产资格,a manufacturing function a qualified producer can perform,释义,Explanatory gloss,组合与现实生成,Composition and realization,模型条件·能力角色,en-pr-qual
+PR-REFLECT,sense:PR-REFLECT,pr-reflect,,2,3.0.0,智能科技体系,problem solvers externalizing and revising their own methods,释义,Explanatory gloss,主体与智能,Agency and intelligence,派生概念·层次,en-pr-reflect
+PR-SELFKNOW,sense:PR-SELFKNOW,pr-selfknow,,2,3.0.0,宇宙的自我认识,a universe coming to know itself through internally generated inquirers,释义,Explanatory gloss,解蔽与知识,Disclosure and knowledge,桥接概念·认识活动,en-pr-selfknow
+PR-SELFREF,sense:PR-SELFREF,pr-selfref,,2,3.0.0,科技生成的自指关系,technology shaping the generation of further technology,释义,Explanatory gloss,组合与现实生成,Composition and realization,桥接概念·生成关系,en-pr-selfref
+PR-TECH,sense:PR-TECH,pr-tech,,2,3.0.0,技术,a procedure for accomplishing a concrete task,释义,Explanatory gloss,组合与现实生成,Composition and realization,派生概念·工艺方案,en-pr-tech
+PRODUCT,sense:PRODUCT,product,,2,3.0.0,生成物,the outcome of a particular generative process,释义,Explanatory gloss,组合与现实生成,Composition and realization,派生概念·结果角色,en-product
+RES-PATH-MAP,sense:RES-PATH-MAP,res-path-map,,1,3.0.0,跨层路径相容性,agreement between mapped paths and the target process,释义,Explanatory gloss,跨学科概念,Interdisciplinary concepts,桥接概念·路径核判据,en-res-path-map
+RES-PRINCIPAL,sense:RES-PRINCIPAL,res-principal,,2,3.0.0,主下集,all tasks implied by a single task in a fixed order,释义,Explanatory gloss,数学与方法,Mathematics and methods,数学概念·偏序子集,en-res-principal
+SURVIVAL-SUBJECT,sense:SURVIVAL-SUBJECT,survival-subject,,1,3.0.0,存续主体,subject of survival evaluation,本批审定用名,Term approved for this edition,目的与存续,Purpose and persistence,识别对象·身份与终止,en-survival-subject
+TECHCORE,sense:TECHCORE,techcore,JBT-00001211,4,3.0.0,科技核,TechCore,研究用名,Research term,本体与存在,Ontology and existence,联合定义·因果规定,en-techcore
+TEL-TEND,sense:TEL-TEND,tel-tend,,2,3.0.0,目的性,orientation of an agent's activity toward an end,释义,Explanatory gloss,目的与存续,Purpose and persistence,派生概念·评价关系,en-tel-tend
+TRANSMIT,sense:TRANSMIT,transmit,,3,3.0.0,传递,the conveyance of generative content,释义,Explanatory gloss,复制与传递,Replication and transmission,过程概念·谱系或承载变化,en-transmit
+UNVEIL,sense:UNVEIL,unveil,,2,3.0.0,解蔽,the acquisition of specific knowledge through actual processes,释义,Explanatory gloss,解蔽与知识,Disclosure and knowledge,过程概念·知识取得,en-unveil
+ARTIFACT,sense:ARTIFACT,artifact,,2,3.0.0,技术物,a concrete object produced through a generative specification,释义,Explanatory gloss,组合与现实生成,Composition and realization,派生概念·具体对象,en-artifact
+AX-ONT-0,sense:AX-ONT-0,ax-ont-0,,3,3.0.0,本体根公设,the root postulate about fundamental ontological identity,释义,Explanatory gloss,本体与存在,Ontology and existence,体系·根层本体规定,en-ax-ont-0
+COPY,sense:COPY,copy,,4,3.0.0,副本,a material realization of a TechCore,释义,Explanatory gloss,本体与存在,Ontology and existence,派生概念·具体实现,en-copy
+CORE-CLOSED,sense:CORE-CLOSED,core-closed,,2,3.0.0,生成闭合集,a set closed under admissible generation operations,释义,Explanatory gloss,数学与方法,Mathematics and methods,集合,en-core-closed
+CORE-COMPOSE,sense:CORE-COMPOSE,core-compose,,2,3.0.0,现实组合,an evidenced combination carried out in the world,释义,Explanatory gloss,组合与现实生成,Composition and realization,现实判据,en-core-compose
+CORE-PROCESS,sense:CORE-PROCESS,core-process,,2,3.0.0,过程科技核,a qualifying procedure that functions as a core,释义,Explanatory gloss,组合与现实生成,Composition and realization,过程类型,en-core-process
+CORE-SLICE,sense:CORE-SLICE,core-slice,,2,3.0.0,共同报告切片,a cross-version reporting domain with a verified bridge,释义,Explanatory gloss,数学与方法,Mathematics and methods,商构造,en-core-slice
+DIRECTED-EVOLUTION,sense:DIRECTED-EVOLUTION,directed-evolution,JBT-00001217,2,3.0.0,定向进化,heritable search directed toward extending generative capacity,释义,Explanatory gloss,进化与能力,Evolution and capacity,派生概念·搜索过程,en-directed-evolution
+ECON-COPROD,sense:ECON-COPROD,econ-coprod,,2,3.0.0,科技核的共同生产者地位,the TechCore's role as a contributor to joint production,释义,Explanatory gloss,学科概念,Disciplinary concepts,经济学·生产角色,en-econ-coprod
+ECON-EXTEND,sense:ECON-EXTEND,econ-extend,,2,3.0.0,拓展生成能力的效率,efficiency of developing transferable new capabilities,释义,Explanatory gloss,学科概念,Disciplinary concepts,经济学·探索成效比较,en-econ-extend
+ECON-NOACCOUNT,sense:ECON-NOACCOUNT,econ-noaccount,,2,3.0.0,科技无账户,a productive method with no provision for its continuation,释义,Explanatory gloss,学科概念,Disciplinary concepts,学科专属·分配状态,en-econ-noaccount
+ECON-RENEW,sense:ECON-RENEW,econ-renew,,2,3.0.0,再生产已有能力的效率,efficiency of preparing an independent successor,释义,Explanatory gloss,学科概念,Disciplinary concepts,经济学·能力接续比较,en-econ-renew
+ECON-SURPLUS,sense:ECON-SURPLUS,econ-surplus,,2,3.0.0,剩余产能,productive capacity available for discretionary use,释义,Explanatory gloss,学科概念,Disciplinary concepts,经济学·可支配余量,en-econ-surplus
+ECON-WEALTH,sense:ECON-WEALTH,econ-wealth,,2,3.0.0,根本财富,generative capacities a technological complex can sustain,释义,Explanatory gloss,学科概念,Disciplinary concepts,经济学·财富的能力基础,en-econ-wealth
+GEN-ORGANIZE,sense:GEN-ORGANIZE,gen-organize,,3,3.0.0,组织自身进化的能力,a lineage's ability to keep improving how it evolves and pass that ability on to its successors,释义,Explanatory gloss,进化与能力,Evolution and capacity,派生概念·谱系能力,en-gen-organize
+HIS-FIELD,sense:HIS-FIELD,his-field,,2,3.0.0,技本历史学,Jiben History,定名,Established name,学科概念,Disciplinary concepts,学科·历史解释,en-his-field
+HIS-RECURGAIN,sense:HIS-RECURGAIN,his-recurgain,,2,3.0.0,生成能力的递归升级,improving how a lineage gains new abilities and passing that improvement on,释义,Explanatory gloss,学科概念,Disciplinary concepts,学科专属·历史过程,en-his-recurgain
+INT-AGG,sense:INT-AGG,int-agg,,4,3.0.0,集合生成智能,aggregate generative intelligence,研究用名,Research term,主体与智能,Agency and intelligence,派生概念·集合聚合量,en-int-agg
+JBT,sense:JBT,jbt,,2,3.0.0,技本论,Jiben Theory,研究用名,Research term,本体与存在,Ontology and existence,体系·研究传统与总理论,en-jbt
+M13-RECEIPT,sense:M13-RECEIPT,m13-receipt,,2,3.0.0,实际批次收据,a sealed record of a valid batch of actual events,释义,Explanatory gloss,数学与方法,Mathematics and methods,模型记录,en-m13-receipt
+MAT-COMB,sense:MAT-COMB,mat-comb,,2,3.0.0,有限视界组合能力,performance available after a bounded number of actual combinations,释义,Explanatory gloss,数学与方法,Mathematics and methods,模型条件·可达表现集,en-mat-comb
+MAT-ROB,sense:MAT-ROB,mat-rob,,2,3.0.0,鲁棒当前能力集,the common part of current capability sets across disturbances,释义,Explanatory gloss,数学与方法,Mathematics and methods,模型条件·情景交集,en-mat-rob
+N-DOMAIN,sense:N-DOMAIN,n-domain,,2,3.0.0,可达赋值域,reachable assignment domain,研究用名,Research term,数学与方法,Mathematics and methods,派生概念·集合,en-n-domain
+N-GENASSIGN,sense:N-GENASSIGN,n-genassign,,2,3.0.0,生成侧赋值,generative-side assignment,研究用名,Research term,数学与方法,Mathematics and methods,派生概念·赋值子集,en-n-genassign
+N-SET,sense:N-SET,n-set,,2,3.0.0,科技核集合,set of TechCores,研究用名,Research term,本体与存在,Ontology and existence,派生概念·集合,en-n-set
+OGT-SIG,sense:OGT-SIG,ogt-sig,,2,3.0.0,O–G–T 有类型三轴签名,O–G–T Typed Tri-Axial Signature,研究用名,Research term,数学与方法,Mathematics and methods,体系·形式签名,en-ogt-sig
+ORDINARY,sense:ORDINARY,ordinary,,2,3.0.0,普通科技核,a TechCore assessed under the ordinary generation criteria,释义,Explanatory gloss,本体与存在,Ontology and existence,派生概念·核类型,en-ordinary
+OUT-LINE,sense:OUT-LINE,out-line,,2,3.0.0,谱系,a history connected by actual transmission and uptake,释义,Explanatory gloss,复制与传递,Replication and transmission,派生概念·关系,en-out-line
+OUT-NONCORE,sense:OUT-NONCORE,out-noncore,,2,3.0.0,非科技核,a contingent realization lacking reproducible generative organization,释义,Explanatory gloss,本体与存在,Ontology and existence,派生概念·实现,en-out-noncore
+OUT-TEMPLATE,sense:OUT-TEMPLATE,out-template,,1,3.0.0,物质范本,a physical exemplar needed to transmit a property,释义,Explanatory gloss,复制与传递,Replication and transmission,操作性概念·载体,en-out-template
+PERSISTENCE,sense:PERSISTENCE,persistence,JBT-00001219,3,3.0.0,持续性,continuation of evolution through time,释义,Explanatory gloss,进化与能力,Evolution and capacity,派生概念·时间性质,en-persistence
+PHI-FIELD,sense:PHI-FIELD,phi-field,,2,3.0.0,技本哲学,Jiben Philosophy,定名,Established name,学科概念,Disciplinary concepts,学科·哲学研究,en-phi-field
+PR-CODE,sense:PR-CODE,pr-code,,3,3.0.0,无损数字传承,lossless transfer of encoded problem-solving states,释义,Explanatory gloss,复制与传递,Replication and transmission,操作性概念·机制,en-pr-code
+PR-INNOV,sense:PR-INNOV,pr-innov,,2,3.0.0,持续创新（新能力义）,"acquisition, after every finite cutoff, of capabilities beyond the means available at that cutoff",释义,Explanatory gloss,进化与能力,Evolution and capacity,历时过程,en-pr-innov
+PR-INORGANIC,sense:PR-INORGANIC,pr-inorganic,,2,3.0.0,定理科技体系,inorganic structures and processes attained under initial rules,释义,Explanatory gloss,元生成与宇宙结构,Metageneration and cosmic structure,派生概念·层次,en-pr-inorganic
+PR-LIFE,sense:PR-LIFE,pr-life,,2,3.0.0,生命科技体系,capabilities reconstructed through biological inheritance,释义,Explanatory gloss,复制与传递,Replication and transmission,派生概念·层次,en-pr-life
+PR-POSSIBLE,sense:PR-POSSIBLE,pr-possible,,2,3.0.0,宇宙自体科技全集,the full range of techniques a universe permits,释义,Explanatory gloss,元生成与宇宙结构,Metageneration and cosmic structure,派生概念·可能范围,en-pr-possible
+PR-RETURN,sense:PR-RETURN,pr-return,,2,3.0.0,加速回报,increasing gains in capability per unit of elapsed time,释义,Explanatory gloss,进化与能力,Evolution and capacity,操作性概念·变化率,en-pr-return
+PR-SCALE,sense:PR-SCALE,pr-scale,,2,3.0.0,标尺性,using technology to compare capabilities across systems,释义,Explanatory gloss,进化与能力,Evolution and capacity,桥接概念·比较条件,en-pr-scale
+PR-SURVCAP,sense:PR-SURVCAP,pr-survcap,,2,3.0.0,存续能力,what a subject can mobilize before a threat arrives,释义,Explanatory gloss,目的与存续,Purpose and persistence,桥接概念·能力,en-pr-survcap
+PR-TRUTH,sense:PR-TRUTH,pr-truth,,2,3.0.0,真值的确定,settlement of a proposition's truth through actual computation,释义,Explanatory gloss,解蔽与知识,Disclosure and knowledge,哲学·认识与本体判断,en-pr-truth
+PR-UBIQ,sense:PR-UBIQ,pr-ubiq,,2,3.0.0,普遍存在性,the presence of generative order beyond human activity,释义,Explanatory gloss,本体与存在,Ontology and existence,派生概念·分布命题的谓词,en-pr-ubiq
+PR-ULINE,sense:PR-ULINE,pr-uline,,3,3.0.0,宇宙谱系的延续,continuation through actual generation and inheritance between universes,释义,Explanatory gloss,元生成与宇宙结构,Metageneration and cosmic structure,桥接概念·假设关系,en-pr-uline
+REALIZATION-SYSTEM,sense:REALIZATION-SYSTEM,realization-system,,2,3.0.0,物质实现系统,a physical system supporting realization,释义,Explanatory gloss,载体与组织,Carriers and organization,实现端与支持条件,en-realization-system
+ROOTCORE,sense:ROOTCORE,rootcore,JBT-00001212,2,3.0.0,根核,the initial ground of generation,释义,Explanatory gloss,元生成与宇宙结构,Metageneration and cosmic structure,原始概念候选·根层规定,en-rootcore
+STRICT-UPGRADE,sense:STRICT-UPGRADE,strict-upgrade,JBT-00001218,2,3.0.0,严格科技升级,a strict extension of causal capability under fixed constraints,释义,Explanatory gloss,进化与能力,Evolution and capacity,操作性概念·比较关系,en-strict-upgrade
+SUBJECT,sense:SUBJECT,subject,,3,3.0.0,主体性,agency in selecting and renewing conditions of realization,释义,Explanatory gloss,主体与智能,Agency and intelligence,桥接概念·因果作用,en-subject
+SURVIVAL,sense:SURVIVAL,survival,,3,3.0.0,存续,survival of the same subject,释义,Explanatory gloss,目的与存续,Purpose and persistence,操作性概念·时间性质,en-survival
+SYS-ONTOLOGY,sense:SYS-ONTOLOGY,sys-ontology,,2,3.0.0,科技本体主义,the position that the TechCore is the sole fundamental ontological kind,释义,Explanatory gloss,本体与存在,Ontology and existence,哲学·本体立场,en-sys-ontology
+TRANSMISSION-CLOSURE,sense:TRANSMISSION-CLOSURE,transmission-closure,,1,3.0.0,传递封闭,closure to transmission,本批审定用名,Term approved for this edition,复制与传递,Replication and transmission,可能性条件·通路,en-transmission-closure
+TYPE,sense:TYPE,type,,2,3.0.0,科技核类型,a class of realizations sharing one generative specification,释义,Explanatory gloss,本体与存在,Ontology and existence,派生概念·类型,en-type
+UGME,sense:UGME,ugme,,2,3.0.0,科技核协作统一母方程,Unified Generative Master Equation,研究用名,Research term,数学与方法,Mathematics and methods,体系·跨层架构,en-ugme
+ULTIMATE-AIM,sense:ULTIMATE-AIM,ultimate-aim,,1,3.0.0,终极目的,ultimate purpose,本批审定用名,Term approved for this edition,目的与存续,Purpose and persistence,目的地位·最终优先,en-ultimate-aim
+ACTUAL,sense:ACTUAL,actual,,2,3.0.0,实际生成,"the relation of first attainment between an event, an ordinary TechCore and a universe",释义,Explanatory gloss,组合与现实生成,Composition and realization,操作性概念·事件与核的关系,en-actual
+AX-GEN-0,sense:AX-GEN-0,ax-gen-0,,2,3.0.0,因果生成根公设,the root requirement of a causal path for every actual history,释义,Explanatory gloss,元生成与宇宙结构,Metageneration and cosmic structure,体系·根层因果规定,en-ax-gen-0
+CALL-ACCESS,sense:CALL-ACCESS,call-access,,1,3.0.0,可调用性,the ability to invoke a capability under stated conditions,释义,Explanatory gloss,组合与现实生成,Composition and realization,可行关系,en-call-access
+CALL-EVENT,sense:CALL-EVENT,call-event,,1,3.0.0,实际调用,an evidenced invocation in a task,释义,Explanatory gloss,组合与现实生成,Composition and realization,执行事件的任务读出,en-call-event
+CARRIER-WHOLE,sense:CARRIER-WHOLE,carrier-whole,,1,3.0.0,载体,carrier,本批审定用名,Term approved for this edition,载体与组织,Carriers and organization,一般义·具体整体,en-carrier-whole
+CLOSURE,sense:CLOSURE,closure,,2,3.0.0,形式闭包,closure under specified operations,释义,Explanatory gloss,数学与方法,Mathematics and methods,派生概念·集合,en-closure
+CORE-ELIGIBLE,sense:CORE-ELIGIBLE,core-eligible,,2,3.0.0,召回资格,having the complete basis for reconstruction,释义,Explanatory gloss,解蔽与知识,Disclosure and knowledge,合取判据,en-core-eligible
+CORE-ROOTINV,sense:CORE-ROOTINV,core-rootinv,,2,3.0.0,构成性继承,retention of root invariants in a derived core,释义,Explanatory gloss,复制与传递,Replication and transmission,结构关系,en-core-rootinv
+CORE-TOKEN,sense:CORE-TOKEN,core-token,,3,3.0.0,实例角色,the role of a realization of an ordinary TechCore in a task,释义,Explanatory gloss,本体与存在,Ontology and existence,实例角色,en-core-token
+ECON-DIRECT,sense:ECON-DIRECT,econ-direct,,2,3.0.0,全额直投科技,allocating all discretionary productive capacity directly to technology,释义,Explanatory gloss,学科概念,Disciplinary concepts,经济学·分配方案,en-econ-direct
+FSD,sense:FSD,fsd,,3,3.0.0,寿命严格一阶随机占优,strict first-order stochastic dominance of lifetimes,释义,Explanatory gloss,数学与方法,Mathematics and methods,操作性概念·分布比较,en-fsd
+JOINT-GUARANTEES,sense:JOINT-GUARANTEES,joint-guarantees,,1,3.0.0,联合保障集,set of jointly attainable survival guarantees,本批审定用名,Term approved for this edition,目的与存续,Purpose and persistence,能力表现·逐项下界,en-joint-guarantees
+LINEAGE-INDEPENDENCE,sense:LINEAGE-INDEPENDENCE,lineage-independence,,1,3.0.0,独立发展谱系,independently developing lineage,本批审定用名,Term approved for this edition,复制与传递,Replication and transmission,相对关系·实际取得史,en-lineage-independence
+LINEAGE-MERGER,sense:LINEAGE-MERGER,lineage-merger,,1,3.0.0,谱系融合,lineage merger,本批审定用名,Term approved for this edition,复制与传递,Replication and transmission,历史关系·共同后继,en-lineage-merger
+LINEAGE-SURVIVAL,sense:LINEAGE-SURVIVAL,lineage-survival,,1,3.0.0,谱系存续概率,lineage survival probability,本批审定用名,Term approved for this edition,目的与存续,Purpose and persistence,时序量·同一接续过程,en-lineage-survival
+M13-COUNT,sense:M13-COUNT,m13-count,,1,3.0.0,实际批次计数测度,a counting measure on realized batch times and marks,释义,Explanatory gloss,数学与方法,Mathematics and methods,随机测度,en-m13-count
+M13-NEW,sense:M13-NEW,m13-new,,2,3.0.0,批次新增核型数,the number of previously unseen types in one batch,释义,Explanatory gloss,数学与方法,Mathematics and methods,批次计数,en-m13-new
+MAT-DENS,sense:MAT-DENS,mat-dens,,2,3.0.0,鲁棒升级下密度,the supremum over policies of the worst-case lower frequency of strict upgrades,释义,Explanatory gloss,数学与方法,Mathematics and methods,模型条件·长期频率,en-mat-dens
+MAT-WEAK,sense:MAT-WEAK,mat-weak,,2,3.0.0,弱持续进化能力,the capacity for infinitely many feasible upgrades,释义,Explanatory gloss,进化与能力,Evolution and capacity,模型条件·无限期能力,en-mat-weak
+METAGENESIS,sense:METAGENESIS,metagenesis,,2,3.0.0,元生成,meta-generation,释义,Explanatory gloss,元生成与宇宙结构,Metageneration and cosmic structure,派生概念·边界事件,en-metagenesis
+N-CONTROL,sense:N-CONTROL,n-control,,2,3.0.0,控制,control,研究用名,Research term,数学与方法,Mathematics and methods,操作性概念·动作,en-n-control
+N-REALASSIGN,sense:N-REALASSIGN,n-realassign,,2,3.0.0,实现侧赋值,realization-side assignment,研究用名,Research term,数学与方法,Mathematics and methods,派生概念·赋值子集,en-n-realassign
+ONT-SINGLEROOT,sense:ONT-SINGLEROOT,ont-singleroot,,1,3.0.0,单根性,dependence on one actual generative origin,释义,Explanatory gloss,元生成与宇宙结构,Metageneration and cosmic structure,派生概念·来源唯一性,en-ont-singleroot
+OUT-AUTO,sense:OUT-AUTO,out-auto,,2,3.0.0,行动自主性,control over the grounds of one’s own action,释义,Explanatory gloss,主体与智能,Agency and intelligence,派生概念·能力,en-out-auto
+OUT-COMPETE,sense:OUT-COMPETE,out-compete,,2,3.0.0,宇宙间竞争,universes constraining each other’s access to conditions of survival,释义,Explanatory gloss,元生成与宇宙结构,Metageneration and cosmic structure,桥接概念·关系,en-out-compete
+OUT-CONT,sense:OUT-CONT,out-cont,,3,3.0.0,生成继承主体的历时同一性,continuity of a subject through generative inheritance,释义,Explanatory gloss,主体与智能,Agency and intelligence,派生概念·关系,en-out-cont
+OUT-EXTEND,sense:OUT-EXTEND,out-extend,,1,3.0.0,谱系生成能力严格拓展,strict expansion of the tasks a lineage can accomplish,释义,Explanatory gloss,进化与能力,Evolution and capacity,派生概念·关系,en-out-extend
+OUT-HAZARD,sense:OUT-HAZARD,out-hazard,,3,3.0.0,分期条件终止风险,chance of irreversible termination conditional on survival to a period,释义,Explanatory gloss,目的与存续,Purpose and persistence,操作性概念·概率,en-out-hazard
+OUT-HETERO,sense:OUT-HETERO,out-hetero,,2,3.0.0,他组织,organization of a solver by another intelligent subject,释义,Explanatory gloss,主体与智能,Agency and intelligence,派生概念·机制,en-out-hetero
+OUT-TELO,sense:OUT-TELO,out-telo,,2,3.0.0,自体科技子集,all ordinary cores a given subject can generate,释义,Explanatory gloss,解蔽与知识,Disclosure and knowledge,派生概念·集合,en-out-telo
+OUT-UNSET,sense:OUT-UNSET,out-unset,,2,3.0.0,真值未定,a formed proposition whose truth has yet to be settled,释义,Explanatory gloss,解蔽与知识,Disclosure and knowledge,派生概念·状态,en-out-unset
+PERPETUAL-EXISTENCE,sense:PERPETUAL-EXISTENCE,perpetual-existence,JBT-00001220,3,3.0.0,永续存在,continued existence without irreversible termination,释义,Explanatory gloss,目的与存续,Purpose and persistence,派生概念·无限期性质,en-perpetual-existence
+PR-BALANCE,sense:PR-BALANCE,pr-balance,,2,3.0.0,存续得失的对称性,opposite effects offsetting survival gains and losses,释义,Explanatory gloss,目的与存续,Purpose and persistence,操作性概念·评价关系,en-pr-balance
+PR-CONSIST,sense:PR-CONSIST,pr-consist,,2,3.0.0,整体自洽性,consistency across domains under one root,释义,Explanatory gloss,本体与存在,Ontology and existence,派生概念·约束,en-pr-consist
+PR-EXPAND,sense:PR-EXPAND,pr-expand,,2,3.0.0,永续扩张,how a universe extends its history and makes use of resources,释义,Explanatory gloss,元生成与宇宙结构,Metageneration and cosmic structure,桥接概念·过程,en-pr-expand
+PR-FREEZE,sense:PR-FREEZE,pr-freeze,,2,3.0.0,初始公理冻结,the continuing validity of a universe's initial rules,释义,Explanatory gloss,元生成与宇宙结构,Metageneration and cosmic structure,派生概念·约束,en-pr-freeze
+PR-IMM,sense:PR-IMM,pr-imm,,3,3.0.0,永生概率,probability that termination never occurs,释义,Explanatory gloss,目的与存续,Purpose and persistence,数学概念·概率,en-pr-imm
+PR-LAYERS,sense:PR-LAYERS,pr-layers,,2,3.0.0,五层科技体系,"five ways of generating, preserving and transmitting technology",释义,Explanatory gloss,组合与现实生成,Composition and realization,分类概念·层次结构,en-pr-layers
+PR-MAKE,sense:PR-MAKE,pr-make,,2,3.0.0,制造,material production of an artifact,释义,Explanatory gloss,组合与现实生成,Composition and realization,操作性概念·实施事件,en-pr-make
+PR-REALIZED,sense:PR-REALIZED,pr-realized,,2,3.0.0,宇宙现象科技全集,the ordinary types realized over a universe's entire history,释义,Explanatory gloss,解蔽与知识,Disclosure and knowledge,派生概念·历史范围,en-pr-realized
+PR-VALUER,sense:PR-VALUER,pr-valuer,,2,3.0.0,自然选择的价值理性,differences in survival prospects shaping inherited outcomes,释义,Explanatory gloss,目的与存续,Purpose and persistence,桥接概念·选择机制,en-pr-valuer
+PR-VIRTUAL,sense:PR-VIRTUAL,pr-virtual,,2,3.0.0,科技的虚拟存在,reproducibility across physical systems,释义,Explanatory gloss,本体与存在,Ontology and existence,派生概念·存在方式,en-pr-virtual
+PR-WINDOW,sense:PR-WINDOW,pr-window,,3,3.0.0,整段风险下界,a common positive lower bound on termination risk over a fixed time window,释义,Explanatory gloss,目的与存续,Purpose and persistence,模型条件·概率界,en-pr-window
+PRIMORDIAL-INTELLIGENCE,sense:PRIMORDIAL-INTELLIGENCE,primordial-intelligence,,1,3.0.0,原初智能,primordial intelligence,本批审定用名,Term approved for this edition,主体与智能,Agency and intelligence,功能义·按已有规定解题,en-primordial-intelligence
+REPLICATE,sense:REPLICATE,replicate,,3,3.0.0,复制,the production of another realization of a specification,释义,Explanatory gloss,复制与传递,Replication and transmission,过程概念·副本变化,en-replicate
+RES-DEPLOY,sense:RES-DEPLOY,res-deploy,,2,3.0.0,活部署,entry into the next stage while the subject remains alive,释义,Explanatory gloss,目的与存续,Purpose and persistence,模型条件·转移事件,en-res-deploy
+RES-FAMILY,sense:RES-FAMILY,res-family,,2,3.0.0,家庭成功（谱系生产）,joint qualification of a batch of successors under a single parent,释义,Explanatory gloss,进化与能力,Evolution and capacity,模型条件·联合事件,en-res-family
+RES-LIVE,sense:RES-LIVE,res-live,,2,3.0.0,活态,state summarizing a surviving system for its next transition,释义,Explanatory gloss,目的与存续,Purpose and persistence,模型条件·状态,en-res-live
+RES-REMAINDER,sense:RES-REMAINDER,res-remainder,,1,3.0.0,局部退出后的整体存续余项,joint probability that the whole survives and the local unit has been lost,释义,Explanatory gloss,跨学科概念,Interdisciplinary concepts,桥接概念·事件概率,en-res-remainder
+RES-TAIL,sense:RES-TAIL,res-tail,,2,3.0.0,余生损失界,upper bound on the probability of surviving a horizon but dying later,释义,Explanatory gloss,目的与存续,Purpose and persistence,派生概念·概率上界,en-res-tail
+RES-TRANSFER,sense:RES-TRANSFER,res-transfer,,2,3.0.0,跨实现系统复验,retesting a relation across implementation systems,释义,Explanatory gloss,跨学科概念,Interdisciplinary concepts,操作性概念·检验方法,en-res-transfer
+ROOT-COPY,sense:ROOT-COPY,root-copy,JBT-00001213,2,3.0.0,根核副本,a local material realization of the root TechCore,释义,Explanatory gloss,本体与存在,Ontology and existence,派生概念·局部实现,en-root-copy
+SELF-UNFOLDING,sense:SELF-UNFOLDING,self-unfolding,JBT-00001214,2,3.0.0,自我展开,the actual history of generation from the initial ground,释义,Explanatory gloss,元生成与宇宙结构,Metageneration and cosmic structure,派生概念·历史过程,en-self-unfolding
+STOCK,sense:STOCK,stock,,4,3.0.0,现实库存,what remains in stock at a given time,释义,Explanatory gloss,解蔽与知识,Disclosure and knowledge,操作性概念·时点存量,en-stock
+SURVIVAL-AIM,sense:SURVIVAL-AIM,survival-aim,,1,3.0.0,存续目的,the aim of survival,本批审定用名,Term approved for this edition,目的与存续,Purpose and persistence,目的内容·指定存续对象,en-survival-aim
+SURVIVAL-ASSURANCE,sense:SURVIVAL-ASSURANCE,survival-assurance,,1,3.0.0,存续保障量,survival assurance,本批审定用名,Term approved for this edition,目的与存续,Purpose and persistence,结果量·全败概率的负对数,en-survival-assurance
+SYS-STUDIES,sense:SYS-STUDIES,sys-studies,,3,3.0.0,技本学,the disciplines grounded in Jiben Theory,释义,Explanatory gloss,学科概念,Disciplinary concepts,体系·学科群,en-sys-studies
+TCA,sense:TCA,tca,,3,3.0.0,科技核代数,the algebra of TechCore composition and generation,释义,Explanatory gloss,数学与方法,Mathematics and methods,体系·数学分支,en-tca
+TEL-AWARE,sense:TEL-AWARE,tel-aware,,3,3.0.0,目的意识,intelligence directed at the agent's own survival,释义,Explanatory gloss,主体与智能,Agency and intelligence,派生概念·自我存续求解,en-tel-aware
+AX-TOT-0,sense:AX-TOT-0,ax-tot-0,,3,3.0.0,总公理,the general axiom of cosmic self-unfolding,释义,Explanatory gloss,元生成与宇宙结构,Metageneration and cosmic structure,体系·总公理的含义及架构,en-ax-tot-0
+CARRIER-COMMUNITY,sense:CARRIER-COMMUNITY,carrier-community,,1,3.0.0,载体群落,carrier community,本批审定用名,Term approved for this edition,载体与组织,Carriers and organization,一般义·关系整体,en-carrier-community
+CARRIER-IDENTITY,sense:CARRIER-IDENTITY,carrier-identity,,1,3.0.0,载体的历时同一性,identity of a carrier over time,本批审定用名,Term approved for this edition,载体与组织,Carriers and organization,整体判据·成员更替,en-carrier-identity
+CARRIER-REPRODUCTION,sense:CARRIER-REPRODUCTION,carrier-reproduction,,1,3.0.0,繁衍,reproduction through the generation of successors,本批审定用名,Term approved for this edition,复制与传递,Replication and transmission,过程义·载体后继,en-carrier-reproduction
+CORE-CONSERVE,sense:CORE-CONSERVE,core-conserve,,2,3.0.0,完整保守扩张,a rule extension preserving and reflecting all old-domain consequences,释义,Explanatory gloss,数学与方法,Mathematics and methods,版本关系,en-core-conserve
+CORE-NOVEL,sense:CORE-NOVEL,core-novel,,2,3.0.0,系统相对新颖性,novelty relative to a fixed system closure,释义,Explanatory gloss,数学与方法,Mathematics and methods,集合判据,en-core-novel
+DIRECTIONAL-COVERAGE,sense:DIRECTIONAL-COVERAGE,directional-coverage,,1,3.0.0,有方向的覆盖倍数,directional coverage factor,本批审定用名,Term approved for this edition,数学与方法,Mathematics and methods,比较量·联合保障的可替代性,en-directional-coverage
+HIST,sense:HIST,hist,,2,3.0.0,累计解蔽史,the cumulative history of attained ordinary TechCore types,释义,Explanatory gloss,解蔽与知识,Disclosure and knowledge,派生概念·历史类型集,en-hist
+INDIVIDUAL-AGENT,sense:INDIVIDUAL-AGENT,individual-agent,,2,3.0.0,智能载体,intelligent carrier,本批审定用名,Term approved for this edition,载体与组织,Carriers and organization,严格个体义·与单智能体同指,en-individual-agent
+INTELLIGENCE-REPRODUCTION,sense:INTELLIGENCE-REPRODUCTION,intelligence-reproduction,,1,3.0.0,智能的再生产,reproduction of intelligence,本批审定用名,Term approved for this edition,主体与智能,Agency and intelligence,过程义·能力接续,en-intelligence-reproduction
+JIBEN-CORE-UNFOLDING,sense:JIBEN-CORE-UNFOLDING,jiben-core-unfolding,,3,3.0.0,技本·核展论,Jiben Core-Unfolding Theory,研究用名,Research term,元生成与宇宙结构,Metageneration and cosmic structure,体系·核心理论,en-jiben-core-unfolding
+LINEAGE-REALIZATION,sense:LINEAGE-REALIZATION,lineage-realization,,1,3.0.0,初始支系接续比例,continuation fraction of initial branches,本批审定用名,Term approved for this edition,目的与存续,Purpose and persistence,统计量·固定初始队列,en-lineage-realization
+MAT-POS,sense:MAT-POS,mat-pos,,2,3.0.0,正率持续进化能力,the capacity to guarantee a positive long-run lower frequency of upgrades,释义,Explanatory gloss,进化与能力,Evolution and capacity,模型条件·长期能力,en-mat-pos
+MAT-WIT,sense:MAT-WIT,mat-wit,,2,3.0.0,正永久值的函数见证,a bounded function certifying positive survival forever under one policy,释义,Explanatory gloss,数学与方法,Mathematics and methods,模型判据,en-mat-wit
+MET-FIRSTGEN,sense:MET-FIRSTGEN,met-firstgen,,2,3.0.0,首次生成,the first qualifying occurrence under a fixed identity rule,释义,Explanatory gloss,数学与方法,Mathematics and methods,操作性概念·历史事件判别,en-met-firstgen
+N-REPLICATOR,sense:N-REPLICATOR,n-replicator,,3,3.0.0,科技核复制子,TechCore replicator,研究用名,Research term,复制与传递,Replication and transmission,派生概念·动力学角色,en-n-replicator
+NONAUTONOMOUS-CARRIER,sense:NONAUTONOMOUS-CARRIER,nonautonomous-carrier,,1,3.0.0,非自主载体,nonautonomous carrier,本批审定用名,Term approved for this edition,载体与组织,Carriers and organization,限定用语·目标取舍由外部支配,en-nonautonomous-carrier
+ONT-ORIGIN,sense:ONT-ORIGIN,ont-origin,,3,3.0.0,粒子同源,a shared constitutive origin of particles,释义,Explanatory gloss,元生成与宇宙结构,Metageneration and cosmic structure,派生概念·实际构成关系,en-ont-origin
+OUT-INNOV,sense:OUT-INNOV,out-innov,,2,3.0.0,持续创新,repeated realization of new generative specifications,释义,Explanatory gloss,进化与能力,Evolution and capacity,派生概念·过程,en-out-innov
+OUT-PHENO,sense:OUT-PHENO,out-pheno,,2,3.0.0,现象科技子集,ordinary core types actually generated by a subject,释义,Explanatory gloss,解蔽与知识,Disclosure and knowledge,派生概念·集合,en-out-pheno
+PERPETUAL-AIM,sense:PERPETUAL-AIM,perpetual-aim,,1,3.0.0,永续存在目的,the aim of perpetual existence,本批审定用名,Term approved for this edition,目的与存续,Purpose and persistence,目的内容·亦称永生目的,en-perpetual-aim
+PR-ATTR,sense:PR-ATTR,pr-attr,,2,3.0.0,科技八大属性,eight properties examined along three axes,释义,Explanatory gloss,本体与存在,Ontology and existence,分类概念·属性组,en-pr-attr
+PR-COALITION,sense:PR-COALITION,pr-coalition,,3,3.0.0,探索项目的可选集价值,the supremum of perpetual survival probabilities attainable with a given menu of research projects,释义,Explanatory gloss,数学与方法,Mathematics and methods,操作性概念·价值函数,en-pr-coalition
+PR-COMPOSABLE,sense:PR-COMPOSABLE,pr-composable,,2,3.0.0,科技的可组合性,the possibility of posing composition across domains,释义,Explanatory gloss,组合与现实生成,Composition and realization,桥接概念·关系,en-pr-composable
+PR-GAP,sense:PR-GAP,pr-gap,,3,3.0.0,存续差距,weighted distance below an attainable best survival curve,释义,Explanatory gloss,目的与存续,Purpose and persistence,模型条件·偏差量,en-pr-gap
+PR-REBUILD,sense:PR-REBUILD,pr-rebuild,,2,3.0.0,宇宙的自我重构,a universe reshaping its own structures under fixed rules,释义,Explanatory gloss,组合与现实生成,Composition and realization,桥接概念·过程,en-pr-rebuild
+RES-RISK,sense:RES-RISK,res-risk,,3,3.0.0,累计致命风险,sum of conditional probabilities of irreversible loss across periods,释义,Explanatory gloss,目的与存续,Purpose and persistence,操作性概念·风险量,en-res-risk
+RES-SAFE,sense:RES-SAFE,res-safe,,2,3.0.0,保护集合,live states from which survival can be secured with probability one,释义,Explanatory gloss,目的与存续,Purpose and persistence,派生概念·状态集合,en-res-safe
+TEF,sense:TEF,tef,,3,3.0.0,目的—存续评价泛函族,Telos Evaluation Functionals,研究用名,Research term,目的与存续,Purpose and persistence,桥接概念·评价泛函族,en-tef
+AXIOM-SYSTEM,sense:AXIOM-SYSTEM,axiom-system,,2,3.0.0,科技核公理体系,Axiomatic System of the TechCore,研究用名,Research term,数学与方法,Mathematics and methods,体系·形式基础,en-axiom-system
+CARRIER-CALL,sense:CARRIER-CALL,carrier-call,,2,3.0.0,智能载体调用,invocation by an intelligent carrier,本批审定用名,Term approved for this edition,组合与现实生成,Composition and realization,主体归属关系,en-carrier-call
+CARRIER-CONSTITUENT,sense:CARRIER-CONSTITUENT,carrier-constituent,,2,3.0.0,智能载体构成核,constituent TechCore of an intelligent carrier,本批审定用名,Term approved for this edition,载体与组织,Carriers and organization,相对于特定整体的构成作用,en-carrier-constituent
+CARRIER-CORE,sense:CARRIER-CORE,carrier-core,,2,3.0.0,智能载体科技核,intelligent carrier TechCore,本批审定用名,Term approved for this edition,载体与组织,Carriers and organization,整体的复合核类型,en-carrier-core
+DRC,sense:DRC,drc,,3,3.0.0,TEF 定向实现能力,Directed Realization Capacity,原译,Original translation,主体与智能,Agency and intelligence,桥接概念·求解能力,en-drc
+GAIN,sense:GAIN,gain,,4,3.0.0,智能载体能力增量,capability gain of an intelligent carrier,本批审定用名,Term approved for this edition,载体与组织,Carriers and organization,操作性概念·能力比较,en-gain
+GEN-COOP,sense:GEN-COOP,gen-coop,,3,3.0.0,协作科技核,cooperative TechCore,研究用名,Research term,载体与组织,Carriers and organization,派生概念·协作机制,en-gen-coop
+GROUP,sense:GROUP,group,,3,3.0.0,智能载体群落,intelligent carrier community,本批审定用名,Term approved for this edition,载体与组织,Carriers and organization,智能成员义·关系整体,en-group
+HIS-DETACH,sense:HIS-DETACH,his-detach,,3,3.0.0,离域,retaining inherited capabilities beyond the reach of old constraints,释义,Explanatory gloss,学科概念,Disciplinary concepts,历史学·历史条件组合,en-his-detach
+HIS-INVERT,sense:HIS-INVERT,his-invert,,3,3.0.0,生成次序与再生产次序倒置,a later creation increasingly shaping how the next generation of its creators is formed,释义,Explanatory gloss,学科概念,Disciplinary concepts,历史学·次序关系,en-his-invert
+HIS-SYMB,sense:HIS-SYMB,his-symb,,3,3.0.0,合生,formation of a continuable whole through mutual dependence,释义,Explanatory gloss,学科概念,Disciplinary concepts,历史学·组织形成,en-his-symb
+INTELLIGENCE-STOCK,sense:INTELLIGENCE-STOCK,intelligence-stock,,3,3.0.0,智能存量,stock of intelligence,本批审定用名,Term approved for this edition,主体与智能,Agency and intelligence,时点能力·现存整套本领,en-intelligence-stock
+OUT-REUSE,sense:OUT-REUSE,out-reuse,,1,3.0.0,新核回用,using newly obtained cores in subsequent innovation,释义,Explanatory gloss,进化与能力,Evolution and capacity,派生概念·机制,en-out-reuse
+PR-BODY,sense:PR-BODY,pr-body,,3,3.0.0,科技体,technological complex,研究用名,Research term,载体与组织,Carriers and organization,桥接概念·系统,en-pr-body
+PR-CROSS,sense:PR-CROSS,pr-cross,,3,3.0.0,跨智能载体继承,inheritance across intelligent carriers,本批审定用名,Term approved for this edition,复制与传递,Replication and transmission,派生概念·继承关系,en-pr-cross
+PR-FEED,sense:PR-FEED,pr-feed,,3,3.0.0,智能载体内反馈,feedback within an intelligent carrier,本批审定用名,Term approved for this edition,复制与传递,Replication and transmission,操作性概念·机制,en-pr-feed
+PR-SELECT,sense:PR-SELECT,pr-select,,3,3.0.0,智能载体间选择,selection among intelligent carriers,本批审定用名,Term approved for this edition,复制与传递,Replication and transmission,派生概念·机制,en-pr-select
+PR-SHARE,sense:PR-SHARE,pr-share,,3,3.0.0,探索项目的次序平均贡献,a project's average marginal contribution across menu orderings,释义,Explanatory gloss,学科概念,Disciplinary concepts,分配规则,en-pr-share
+SOC-COORD,sense:SOC-COORD,soc-coord,,3,3.0.0,一体化（群落）,development of effective coordination within a community,释义,Explanatory gloss,学科概念,Disciplinary concepts,学科专属概念·组织变化,en-soc-coord
+SOC-ORG,sense:SOC-ORG,soc-org,,3,3.0.0,有机化（群落）,development of complementary roles within a community,释义,Explanatory gloss,学科概念,Disciplinary concepts,学科专属概念·组织变化,en-soc-org
+T0,sense:T0,t0,,3,3.0.0,目的根公设,the selected telic persistence-evaluation postulate,研究用名,Research term,目的与存续,Purpose and persistence,原始概念候选·公设的含义,en-t0
+TCE,sense:TCE,tce,,3,3.0.0,技本经济学,Jiben Economics,定名,Established name,学科概念,Disciplinary concepts,学科·生产与分配研究,en-tce
+TOOL-CORE,sense:TOOL-CORE,tool-core,,2,3.0.0,工具科技核,a TechCore used as a tool in a specified task,释义,Explanatory gloss,载体与组织,Carriers and organization,被调用的工具机制,en-tool-core
+ECON-VALUE,sense:ECON-VALUE,econ-value,,3,3.0.0,群落经济价值,the contribution of a capability to a community after feasible adaptation,释义,Explanatory gloss,学科概念,Disciplinary concepts,经济学·反事实贡献,en-econ-value
+GEN-INTER,sense:GEN-INTER,gen-inter,,3,3.0.0,跨代递归,successors acquiring the ability to revise the mechanism through which they were trained and selected,释义,Explanatory gloss,主体与智能,Agency and intelligence,派生概念·继承过程,en-gen-inter
+OBJECTIVE,sense:OBJECTIVE,objective,,3,3.0.0,终极目的函数,the probability criterion for perpetual cosmic existence,释义,Explanatory gloss,目的与存续,Purpose and persistence,派生概念·条件读出,en-objective
+PHI-GROUP-KNOW,sense:PHI-GROUP-KNOW,phi-group-know,,3,3.0.0,群落知识,knowledge a group can check and use collectively,释义,Explanatory gloss,学科概念,Disciplinary concepts,哲学·群落认识的判据,en-phi-group-know
+PR-COSMIC,sense:PR-COSMIC,pr-cosmic,,3,3.0.0,科技宇宙化,rebuilding independent problem solvers beyond the range of their species of origin,释义,Explanatory gloss,主体与智能,Agency and intelligence,桥接概念·过程,en-pr-cosmic
+PR-INSTITUTION,sense:PR-INSTITUTION,pr-institution,,3,3.0.0,制度,a reproducible mechanism of human coordination,释义,Explanatory gloss,跨学科概念,Interdisciplinary concepts,学科概念·协作机制,en-pr-institution
+RES-BUDGET,sense:RES-BUDGET,res-budget,,2,3.0.0,无新核回用的准备进度预算,bound on cumulative preparation without reuse of later core types,释义,Explanatory gloss,数学与方法,Mathematics and methods,操作性概念·进度上界,en-res-budget
+RES-REUSE-COUNT,sense:RES-REUSE-COUNT,res-reuse-count,,2,3.0.0,回用新核型数,number of distinct new core types actually reused for later capabilities,释义,Explanatory gloss,数学与方法,Mathematics and methods,操作性概念·历史计数,en-res-reuse-count
+SOC-BEAR,sense:SOC-BEAR,soc-bear,,3,3.0.0,组织持续承载,organizational capacity to rebuild cooperation after disruption,释义,Explanatory gloss,学科概念,Disciplinary concepts,社会学·组织能力,en-soc-bear
+SOC-FIELD,sense:SOC-FIELD,soc-field,,3,3.0.0,技本社会学,Jiben Sociology,定名,Established name,学科概念,Disciplinary concepts,学科·研究领域,en-soc-field
+SOC-LEARN,sense:SOC-LEARN,soc-learn,,3,3.0.0,智能化（群落）,development of collective problem solving,释义,Explanatory gloss,学科概念,Disciplinary concepts,学科专属概念·能力变化,en-soc-learn
+UNIVERSE-GAIN,sense:UNIVERSE-GAIN,universe-gain,,4,3.0.0,宇宙 T₀ 增益,gain in the universe’s probability of perpetual existence,本批审定用名,Term approved for this edition,目的与存续,Purpose and persistence,根层差额·指定比较,en-universe-gain
+STOCK-VALUE,sense:STOCK-VALUE,stock-value,,3,3.0.0,智能存量的统一度量,common scalar measure of the stock of intelligence,本批审定用名,Term approved for this edition,主体与智能,Agency and intelligence,跨载体标量·整套能力归属,en-stock-value

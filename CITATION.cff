@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Cite the Zenodo edition used and the relevant identifier or section."
+type: dataset
+title: "Jiben Theory Concept Canon / 技本论概念正典"
+authors:
+  - family-names: Huang
+    given-names: Man
+    orcid: "https://orcid.org/0009-0003-3809-5105"
+version: "3.0.0"
+doi: "10.5281/zenodo.25796729"
+date-released: 2026-12-30
+url: "https://zenodo.org/records/25796729"
+license: CC-BY-4.0
+repository-code: "https://github.com/huangmanresearch/jiben-concept-canon"
+preferred-citation:
+  type: book
+  title: "Jiben Theory Concept Canon / 技本论概念正典"
+  authors:
+    - family-names: Huang
+      given-names: Man
+      orcid: "https://orcid.org/0009-0003-3809-5105"
+  edition: "3.0.0"
+  year: 2026
+  publisher:
+    name: Zenodo
+  doi: "10.5281/zenodo.25796729"
+  url: "https://zenodo.org/records/25796729"

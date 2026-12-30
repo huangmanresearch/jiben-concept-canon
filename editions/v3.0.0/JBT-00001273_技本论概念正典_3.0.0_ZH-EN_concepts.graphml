@@ -1,0 +1,3555 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns">
+  <key id="zh" for="node" attr.name="zh" attr.type="string" />
+  <key id="en" for="node" attr.name="en" attr.type="string" />
+  <key id="domain" for="node" attr.name="domain" attr.type="string" />
+  <key id="revision" for="node" attr.name="revision" attr.type="int" />
+  <key id="label" for="node" attr.name="label" attr.type="string" />
+  <key id="relation" for="edge" attr.name="relation" attr.type="string" />
+  <graph id="JBT" edgedefault="directed">
+    <node id="ATTEMPT-FLUX">
+      <data key="zh">尝试通量</data>
+      <data key="en">attempt throughput</data>
+      <data key="domain">主体与智能</data>
+      <data key="revision">2</data>
+      <data key="label">本批审定用名</data>
+    </node>
+    <node id="CORE-ACTIVE">
+      <data key="zh">当前活跃配置</data>
+      <data key="en">the configuration executable now</data>
+      <data key="domain">载体与组织</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="CORE-ANCHOR">
+      <data key="zh">非平凡结构识别</data>
+      <data key="en">testing a structural interpretation against independent anchors</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="CORE-CERT">
+      <data key="zh">接口证书互补性</data>
+      <data key="en">nondecreasing marginal weight of completed interface certificates</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="CORE-DISPOSE">
+      <data key="zh">自由弃置（可达域）</data>
+      <data key="en">the option to leave additions unused without burdening old paths</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="CORE-FEASIBLE">
+      <data key="zh">召回可行性</data>
+      <data key="en">being able to complete reconstruction under present constraints</data>
+      <data key="domain">解蔽与知识</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="CORE-OCC">
+      <data key="zh">现实事件</data>
+      <data key="en">a particular occurrence in physical history</data>
+      <data key="domain">本体与存在</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="CORE-RECALL">
+      <data key="zh">实际召回</data>
+      <data key="en">a reconstruction carried out with execution evidence</data>
+      <data key="domain">解蔽与知识</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="DRC-GENERAL">
+      <data key="zh">定向实现能力</data>
+      <data key="en">Directed Realization Capacity</data>
+      <data key="domain">主体与智能</data>
+      <data key="revision">1</data>
+      <data key="label">研究用名</data>
+    </node>
+    <node id="ECON-COMP">
+      <data key="zh">概率赔偿期望</data>
+      <data key="en">expected discounted recovery on a paid investment</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="ECON-CREDIT">
+      <data key="zh">信用（探索融资）</data>
+      <data key="en">using future income to fund present research</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="ECON-EQUIL">
+      <data key="zh">均衡的再生产条件</data>
+      <data key="en">conditions for renewing the inputs that sustain market clearing</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="ECON-OUTPUT">
+      <data key="zh">生产已有产品的效率</data>
+      <data key="en">efficiency in delivering established products</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="GENERATION">
+      <data key="zh">生成</data>
+      <data key="en">the causal formation of a result</data>
+      <data key="domain">组合与现实生成</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="HIS-ALIK">
+      <data key="zh">ALIK 相位次序</data>
+      <data key="en">phase ordering after a major technological shock</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="HIS-COMPRESS">
+      <data key="zh">历史过程压缩</data>
+      <data key="en">a falling share of prior search that successors must repeat</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="HIS-EARLY">
+      <data key="zh">试错前移</data>
+      <data key="en">screening out failures before wider exposure</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="HIS-ENDOG">
+      <data key="zh">生成条件内生化</data>
+      <data key="en">bringing a necessary condition under an organization's own control</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="HIS-HBOM">
+      <data key="zh">HBOM 权力截面</data>
+      <data key="en">a snapshot of power across two divisions of control</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="HIS-IMPORT">
+      <data key="zh">跨域传入</data>
+      <data key="en">arrival through a traceable chain across domains</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="HIS-RESTORE">
+      <data key="zh">现实能力重建</data>
+      <data key="en">regaining operational capacity after an interruption</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="HIS-SAVE">
+      <data key="zh">知识保存</data>
+      <data key="en">what can be recovered from surviving records</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="HIS-TEST">
+      <data key="zh">因果八鉴</data>
+      <data key="en">eight checks on historical causal explanations</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="HIS-TRANSFER">
+      <data key="zh">进化代价转移</data>
+      <data key="en">changes in who bears the cost of learning from failure</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="IDENTITY">
+      <data key="zh">同一性</data>
+      <data key="en">when two realizations count as the same</data>
+      <data key="domain">本体与存在</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="INTEL">
+      <data key="zh">智能</data>
+      <data key="en">the capacity to solve concrete problems</data>
+      <data key="domain">主体与智能</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="KNOW">
+      <data key="zh">因果知识</data>
+      <data key="en">a reproducible causal specification</data>
+      <data key="domain">解蔽与知识</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="M14-EXEC">
+      <data key="zh">可执行策略路径律</data>
+      <data key="en">the path law induced by an executable policy</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="M14-HIST">
+      <data key="zh">实际历史路径律</data>
+      <data key="en">the probability law of the historical path process</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="MAT-CARD">
+      <data key="zh">能力测度对象卡</data>
+      <data key="en">the specification fixing a capability comparison</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="MAT-DOWN">
+      <data key="zh">能力下集</data>
+      <data key="en">a downward-closed set of performance guarantees</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="MAT-POLICY">
+      <data key="zh">同信息策略保持</data>
+      <data key="en">preservation of an executable policy under the same information</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="MAT-REGEN">
+      <data key="zh">非平凡再生策略（双域模型）</data>
+      <data key="en">a policy with a positive chance of attempting regeneration from one live domain</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">1</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="MAT-RESOURCE">
+      <data key="zh">资源条件覆盖</data>
+      <data key="en">the share of tasks successfully completed within cost and time limits</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="MAT-VIAB">
+      <data key="zh">鲁棒可行核</data>
+      <data key="en">initial states from which one policy maintains feasibility against all allowed disturbances</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="MAT-WEIGHT">
+      <data key="zh">加权覆盖</data>
+      <data key="en">the weighted share of successful tasks</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="MET-COST">
+      <data key="zh">完整成本（过程比较）</data>
+      <data key="en">all costs over the relevant interval with payment timing preserved</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">1</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="MET-JOINT">
+      <data key="zh">同单资格（G39）</data>
+      <data key="en">eligibility requiring payment and activation on the same accepted order</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="N-NOISE">
+      <data key="zh">搜索扰动</data>
+      <data key="en">search disturbance</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">研究用名</data>
+    </node>
+    <node id="N-PLATFORM">
+      <data key="zh">科技平台</data>
+      <data key="en">technology platform</data>
+      <data key="domain">组合与现实生成</data>
+      <data key="revision">2</data>
+      <data key="label">研究用名</data>
+    </node>
+    <node id="OUT-BOUNDARY">
+      <data key="zh">边界（生成判据）</data>
+      <data key="en">conditions taken as given in a generative explanation</data>
+      <data key="domain">组合与现实生成</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="OUT-COMMON">
+      <data key="zh">共同风险</data>
+      <data key="en">exposure of several sites to shared failure</data>
+      <data key="domain">目的与存续</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="OUT-CONSTRUCT">
+      <data key="zh">建构</data>
+      <data key="en">bringing a generative specification into concrete realization</data>
+      <data key="domain">组合与现实生成</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="OUT-CORRECT">
+      <data key="zh">独立纠错能力</data>
+      <data key="en">ability to detect and correct error on independent grounds</data>
+      <data key="domain">主体与智能</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="OUT-DISPOSE">
+      <data key="zh">处分权</data>
+      <data key="en">authority to dispose of resources or rights within a defined scope</data>
+      <data key="domain">主体与智能</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="OUT-DRIFT">
+      <data key="zh">中性漂移</data>
+      <data key="en">random changes in the frequency of selectively equivalent variants</data>
+      <data key="domain">进化与能力</data>
+      <data key="revision">1</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="OUT-EQUIV">
+      <data key="zh">等效求解</data>
+      <data key="en">solving the same problem through a different process</data>
+      <data key="domain">解蔽与知识</data>
+      <data key="revision">1</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="OUT-FUNCTION">
+      <data key="zh">功能等效</data>
+      <data key="en">interchangeability for a stipulated task</data>
+      <data key="domain">本体与存在</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="OUT-FUSION">
+      <data key="zh">利益融合</data>
+      <data key="en">full alignment of interests within a common undertaking</data>
+      <data key="domain">目的与存续</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="OUT-GROUND">
+      <data key="zh">本体论奠基</data>
+      <data key="en">how facts obtain in virtue of more fundamental facts</data>
+      <data key="domain">本体与存在</data>
+      <data key="revision">1</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="OUT-MAINT">
+      <data key="zh">自我维持</data>
+      <data key="en">renewing the conditions of one’s own activity</data>
+      <data key="domain">主体与智能</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="OUT-OPTION">
+      <data key="zh">后继者选择价值</data>
+      <data key="en">value of preserving successors’ options and grounds for judgment</data>
+      <data key="domain">目的与存续</data>
+      <data key="revision">1</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="OUT-PROP">
+      <data key="zh">具体命题的形成</data>
+      <data key="en">the formation of a determinate proposition in an actual organization</data>
+      <data key="domain">解蔽与知识</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="OUT-REP">
+      <data key="zh">代表权</data>
+      <data key="en">legitimate authority to decide on another’s behalf</data>
+      <data key="domain">主体与智能</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="OUT-SYMM">
+      <data key="zh">有号作用的最大对称部分</data>
+      <data key="en">the largest attainable range admitting opposite effects</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="OUT-TARGET">
+      <data key="zh">目标（生成判据）</data>
+      <data key="en">the result or capacity a generative account must explain</data>
+      <data key="domain">组合与现实生成</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="OUT-TOTAL">
+      <data key="zh">宇宙历时总科技体</data>
+      <data key="en">the universe as an organized whole across actual history</data>
+      <data key="domain">本体与存在</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="OUT-VALUE">
+      <data key="zh">价值理性</data>
+      <data key="en">the basis for deciding what is worth pursuing</data>
+      <data key="domain">目的与存续</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PHI-DUTY">
+      <data key="zh">积极改进委托下的合格办法</data>
+      <data key="en">a qualifying means of fulfilling a mandate to improve</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PHI-FIRST">
+      <data key="zh">第一因（长程方向义）</data>
+      <data key="en">a cause of directional change in long-run possibilities</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PHI-GAIN">
+      <data key="zh">解释增量</data>
+      <data key="en">what a theory adds on unfamiliar tasks</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PHI-LOCK">
+      <data key="zh">秩序锁定</data>
+      <data key="en">preservation of a causal response across specified changes</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PHI-MERGE">
+      <data key="zh">一次交付的记录合并</data>
+      <data key="en">merging histories for exact one-way communication</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PHI-NECESSARY">
+      <data key="zh">生成路径必要性</data>
+      <data key="en">necessity across all admissible routes to an outcome</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PHI-NEUTRAL">
+      <data key="zh">整体中立性</data>
+      <data key="en">absence of an axiomatic preference for any species</data>
+      <data key="domain">目的与存续</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PHI-PRIOR">
+      <data key="zh">构成上的优先性</data>
+      <data key="en">priority in what makes a capacity possible</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PHYS-DEGENERACY">
+      <data key="zh">广义物理简并</data>
+      <data key="en">physical degeneracy in the broad sense</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">1</data>
+      <data key="label">本批审定用名</data>
+    </node>
+    <node id="POL-ADMIN">
+      <data key="zh">行政能力（国家）</data>
+      <data key="en">a state's capacity to process and correct cases</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="POL-AUTH">
+      <data key="zh">事实权威</data>
+      <data key="en">acceptance of directives as grounds for action</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="POL-BELIEF">
+      <data key="zh">合法性信念</data>
+      <data key="en">belief that a specified ruler is entitled to govern</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="POL-CHECK">
+      <data key="zh">权力的独立检验</data>
+      <data key="en">independent scrutiny of an exercise of power</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="POL-COERCE">
+      <data key="zh">强制（政治作用）</data>
+      <data key="en">altering the cost of holding to a judgment</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="POL-COMMIT">
+      <data key="zh">承诺能力（国家）</data>
+      <data key="en">a state's capacity to sustain enforceable commitments across time</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="POL-COORD">
+      <data key="zh">协调能力（国家）</data>
+      <data key="en">a state's ability to complete joint tasks across agencies</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="POL-ENFORCE">
+      <data key="zh">强制能力（国家）</data>
+      <data key="en">a state's sustained ability to enforce constraints</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="POL-EXTERNAL">
+      <data key="zh">对外能力（国家）</data>
+      <data key="en">a state's ability to meet obligations under external constraints</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="POL-FACT">
+      <data key="zh">事实能力（政治判断）</data>
+      <data key="en">practical capacity to perform a specified task</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="POL-JUST">
+      <data key="zh">规范正当性</data>
+      <data key="en">the adequacy of reasons offered to those bound</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="POL-PERSUADE">
+      <data key="zh">说服（政治作用）</data>
+      <data key="en">changing another person's judgment through reasons</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="POL-POWER">
+      <data key="zh">权力</data>
+      <data key="en">a party's ability to change another's important options or enforce a contested decision</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="POL-REPAIR">
+      <data key="zh">共同体纠错能力</data>
+      <data key="en">a community's capacity for repeated correction</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="POL-REVENUE">
+      <data key="zh">征取能力（国家）</data>
+      <data key="en">resources a state can identify, collect and transfer</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="POL-STATE">
+      <data key="zh">国家能力</data>
+      <data key="en">what a state can accomplish under specified conditions</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="POL-VALID">
+      <data key="zh">法制有效性</data>
+      <data key="en">whether an act satisfies the governing rules</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-AUTON">
+      <data key="zh">强自主性</data>
+      <data key="en">a technological system reshaping the conditions of future choice</data>
+      <data key="domain">主体与智能</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-BOUND">
+      <data key="zh">认识边界</data>
+      <data key="en">limits of what a situated knower can establish</data>
+      <data key="domain">解蔽与知识</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-COMMONS">
+      <data key="zh">天然公域</data>
+      <data key="en">knowledge repeatedly usable outside its original control</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-COV">
+      <data key="zh">科技知识的协变性</data>
+      <data key="en">preservation of generative relations under translation between knowledge systems</data>
+      <data key="domain">解蔽与知识</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-DEBT">
+      <data key="zh">消费黑洞（净借入义）</data>
+      <data key="en">a net borrower sustaining purchases of surplus output</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-DEMAND">
+      <data key="zh">消费黑洞（探索需求义）</data>
+      <data key="en">open-ended resource needs of research</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-DIRSOURCE">
+      <data key="zh">自主长程方向源</data>
+      <data key="en">what can independently open or redirect a long-run path</data>
+      <data key="domain">进化与能力</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-ENDOW">
+      <data key="zh">原始资源禀赋</data>
+      <data key="en">resources counted once at their origin</data>
+      <data key="domain">元生成与宇宙结构</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-EXEC">
+      <data key="zh">执行事件</data>
+      <data key="en">one occasion on which a procedure is carried out</data>
+      <data key="domain">组合与现实生成</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-FIRST">
+      <data key="zh">首次需要</data>
+      <data key="en">the first need to respond to a distinct contingency</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-INDEX">
+      <data key="zh">自主指数</data>
+      <data key="en">choice uncertainty removed at a given decision step</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-INVAR">
+      <data key="zh">时空不变性</data>
+      <data key="en">a generative relation that holds across places and times</data>
+      <data key="domain">本体与存在</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-MISMATCH">
+      <data key="zh">利润错配</data>
+      <data key="en">a gap between social benefits and funding for renewal</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-NATURE">
+      <data key="zh">自然界的方法</data>
+      <data key="en">how nature retains alternatives in light of outcomes</data>
+      <data key="domain">复制与传递</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-OV">
+      <data key="zh">接口期权价值</data>
+      <data key="en">the change in marginal contribution under future arrivals</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-PAIR">
+      <data key="zh">生成作用的对称性</data>
+      <data key="en">opposite attainable effects under the same constraints</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-REDEEM">
+      <data key="zh">货币的最终兑现主体</data>
+      <data key="en">the system sustaining redemption in goods and services</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-RESERVE">
+      <data key="zh">启动储备（双路接续）</data>
+      <data key="en">resources set aside before a two-successor production cycle</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-SCI">
+      <data key="zh">科学</data>
+      <data key="en">methods of investigating regularities in the universe</data>
+      <data key="domain">解蔽与知识</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-SCIENTIFIC">
+      <data key="zh">科学性</data>
+      <data key="en">how well a method withstands specified tests</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-TIE">
+      <data key="zh">简并（方案选择）</data>
+      <data key="en">distinct alternatives tied for the optimum</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-TRIAL">
+      <data key="zh">试验可达性</data>
+      <data key="en">whether an experiment can be started within available means</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-ZEROERROR">
+      <data key="zh">两操作零错判条件</data>
+      <data key="en">perfect discrimination of two operations from a single noisy reading</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PURPOSE">
+      <data key="zh">目的</data>
+      <data key="en">an outcome sought by a subject</data>
+      <data key="domain">目的与存续</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="REACH">
+      <data key="zh">现实可达域</data>
+      <data key="en">outcomes attainable along feasible paths</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="RECORD-MEDIUM">
+      <data key="zh">记录介质</data>
+      <data key="en">a medium that retains a readable record</data>
+      <data key="domain">解蔽与知识</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="RES-AGG">
+      <data key="zh">跨层评价资料充分性</data>
+      <data key="en">sufficiency of lower-level evaluations and structural data for a higher-level assessment</data>
+      <data key="domain">跨学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="RES-BARRIER">
+      <data key="zh">屏障（非消耗配方）</data>
+      <data key="en">set of tool types that cannot be restored once entirely lost</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">1</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="RES-COMMON-ACT">
+      <data key="zh">共同可行干预</data>
+      <data key="en">one intervention that qualifies in every state compatible with an observation</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="RES-FIELD">
+      <data key="zh">学科独立性判据</data>
+      <data key="en">test for a distinct explanatory task warranting a discipline</data>
+      <data key="domain">跨学科概念</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="RES-HAND">
+      <data key="zh">接班效应</data>
+      <data key="en">effect of a rule commitment on the probability of qualifying as successor</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="RES-HOLDOUT">
+      <data key="zh">留出评分</data>
+      <data key="en">scoring predictions on observations withheld from calibration</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="RES-LATE">
+      <data key="zh">晚期消融效应</data>
+      <data key="en">service lost by removing a function after succession</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="RES-PAIRED">
+      <data key="zh">正研发披露配对比例</data>
+      <data key="en">share of treated firms reporting positive R&amp;D both before and after intervention among treated firms reporting a positive amount at least once in the observation window</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="RES-PROFILE">
+      <data key="zh">画像</data>
+      <data key="en">task-specific specification of what a description preserves</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="RES-QUOT">
+      <data key="zh">偏运算的商上可定义性（忠实反映定义域）</data>
+      <data key="en">ability to evaluate a partial operation faithfully on equivalence classes</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="RES-RESULT-MAP">
+      <data key="zh">跨层联合结果映射</data>
+      <data key="en">mapping complete joint outcomes to another level of evaluation</data>
+      <data key="domain">跨学科概念</data>
+      <data key="revision">1</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="RES-RETAIN">
+      <data key="zh">选择性保留</data>
+      <data key="en">retaining a new result on the basis of information available before the next task</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="RES-SOURCE">
+      <data key="zh">继承来源增益</data>
+      <data key="en">net gain attributable to obtaining a rule from a predecessor</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="RES-STATE-MAP">
+      <data key="zh">跨层状态转移相容性</data>
+      <data key="en">agreement of state laws under projection and time evolution</data>
+      <data key="domain">跨学科概念</data>
+      <data key="revision">1</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="RES-SWITCH">
+      <data key="zh">换版投影相容性</data>
+      <data key="en">preservation of projected transitions across a change of version</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">1</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="RESOURCE-INPUT">
+      <data key="zh">非工具资源投入</data>
+      <data key="en">resource inputs outside the tool account</data>
+      <data key="domain">组合与现实生成</data>
+      <data key="revision">1</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="SOC-ACCESS">
+      <data key="zh">成员经由关系调用</data>
+      <data key="en">access to another person's service through a relationship</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="SOC-CATCH">
+      <data key="zh">个体赶上群体（任务义）</data>
+      <data key="en">one recipient matching prior group performance on a task</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="SOC-DOMAIN">
+      <data key="zh">社会支持域</data>
+      <data key="en">the range of social arrangements under specified constraints</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="SOC-JOINT">
+      <data key="zh">团队联合实现</data>
+      <data key="en">timely combination of complementary abilities in one task</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="SOC-POS">
+      <data key="zh">社会位置</data>
+      <data key="en">a person's place in work and interaction</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="SOC-REPRO">
+      <data key="zh">社会再生产</data>
+      <data key="en">renewal of the people and relations sustaining social life</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="SOC-STRATA">
+      <data key="zh">机会差别的能力转化</data>
+      <data key="en">unequal opportunities becoming differences in acquired skill</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="STATE-CHANGE">
+      <data key="zh">演化</data>
+      <data key="en">change of state over time</data>
+      <data key="domain">进化与能力</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="TEL-STANDING">
+      <data key="zh">请求受到考虑的资格</data>
+      <data key="en">standing to have a claim considered</data>
+      <data key="domain">目的与存续</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="CAP">
+      <data key="zh">生成能力</data>
+      <data key="en">what an agent or system can generate</data>
+      <data key="domain">进化与能力</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="COMBINE">
+      <data key="zh">组合机制</data>
+      <data key="en">a mechanism that makes component operations work together</data>
+      <data key="domain">组合与现实生成</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="CORE-CLCARD">
+      <data key="zh">固定闭包签名</data>
+      <data key="en">the fixed setting for a formal closure calculation</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="CORE-LIFT">
+      <data key="zh">旧路径保留条件</data>
+      <data key="en">conditions for lifting old executable paths without changing outcomes</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="CORE-STORE">
+      <data key="zh">本体历史保存</data>
+      <data key="en">a core attested by a past generation event</data>
+      <data key="domain">解蔽与知识</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="CORE-VERSION">
+      <data key="zh">版本化历史</data>
+      <data key="en">a history indexed by identity and operator version</data>
+      <data key="domain">解蔽与知识</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="CORE-WITNESS">
+      <data key="zh">物理见证</data>
+      <data key="en">evidence tied to a particular physical occurrence</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="EVOLUTION">
+      <data key="zh">进化</data>
+      <data key="en">heritable change in a lineage</data>
+      <data key="domain">进化与能力</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="GEN-HIER">
+      <data key="zh">层级递归</data>
+      <data key="en">joint problem solving that becomes a unit at another level</data>
+      <data key="domain">主体与智能</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="GEN-RECUR">
+      <data key="zh">递归生成</data>
+      <data key="en">generation whose products enter subsequent generation</data>
+      <data key="domain">组合与现实生成</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="GOAL-AWARENESS">
+      <data key="zh">主动目标意识</data>
+      <data key="en">the ability to decide whether to maintain or revise one’s goals</data>
+      <data key="domain">主体与智能</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="HIS-LOCAL">
+      <data key="zh">本地实际生成</data>
+      <data key="en">production performed within a specified locality</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="HIS-REDISC">
+      <data key="zh">独立再发现</data>
+      <data key="en">independent recovery of a previously attained method</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="INT-UNIT">
+      <data key="zh">单元生成智能</data>
+      <data key="en">unit generative intelligence</data>
+      <data key="domain">主体与智能</data>
+      <data key="revision">3</data>
+      <data key="label">研究用名</data>
+    </node>
+    <node id="LOCAL-INTELLIGENCE-INDEX">
+      <data key="zh">局部智能指数</data>
+      <data key="en">local intelligence index</data>
+      <data key="domain">主体与智能</data>
+      <data key="revision">1</data>
+      <data key="label">本批审定用名</data>
+    </node>
+    <node id="MAT-CLOSED">
+      <data key="zh">拓扑闭能力下集</data>
+      <data key="en">a capability down-set closed in a fixed topology</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">1</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="MAT-INITVAL">
+      <data key="zh">上层初值的身份可定性</data>
+      <data key="en">whether identity alone determines an upper-level initial value</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="MAT-NOW">
+      <data key="zh">当前能力集</data>
+      <data key="en">the down-set of currently feasible performance</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="N-ASSIGN">
+      <data key="zh">赋值</data>
+      <data key="en">assignment</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">研究用名</data>
+    </node>
+    <node id="N-COMPAT">
+      <data key="zh">接口兼容度</data>
+      <data key="en">interface compatibility</data>
+      <data key="domain">组合与现实生成</data>
+      <data key="revision">2</data>
+      <data key="label">研究用名</data>
+    </node>
+    <node id="OUT-DELIVERY">
+      <data key="zh">资源兑现量</data>
+      <data key="en">amount of a resource actually delivered by a deadline</data>
+      <data key="domain">组合与现实生成</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="OUT-END">
+      <data key="zh">内在目的</data>
+      <data key="en">an outcome sought for its own sake</data>
+      <data key="domain">目的与存续</data>
+      <data key="revision">1</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="OUT-MEANS">
+      <data key="zh">工具性目的</data>
+      <data key="en">an outcome sought for its contribution to a further end</data>
+      <data key="domain">目的与存续</data>
+      <data key="revision">1</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="OUT-MULTI">
+      <data key="zh">多重实现</data>
+      <data key="en">different ways of realizing one specification</data>
+      <data key="domain">本体与存在</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="OUT-NOVEL">
+      <data key="zh">现实新颖性</data>
+      <data key="en">what is new in actual history</data>
+      <data key="domain">组合与现实生成</data>
+      <data key="revision">1</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="OUT-SUFF">
+      <data key="zh">因果生成充分性</data>
+      <data key="en">whether a causal organization suffices for generation</data>
+      <data key="domain">组合与现实生成</data>
+      <data key="revision">1</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="OUT-TOOL">
+      <data key="zh">工具理性</data>
+      <data key="en">assessing which means work for a given end</data>
+      <data key="domain">目的与存续</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="POL-CORRUPT">
+      <data key="zh">广义政治腐败</data>
+      <data key="en">abuse of office to suppress a known feasible public benefit</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="POL-COSMIC">
+      <data key="zh">宇宙代表资格</data>
+      <data key="en">authority to decide for others in the name of the universe's ultimate purpose</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="POL-DOMAIN">
+      <data key="zh">政治支持域</data>
+      <data key="en">the range of outcomes politically attainable through feasible causal paths</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="POL-DUAL">
+      <data key="zh">权力配置的双重作用</data>
+      <data key="en">the two effects of allocating power</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="POL-FIELD">
+      <data key="zh">技本政治学</data>
+      <data key="en">Jiben Political Science</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">3</data>
+      <data key="label">定名</data>
+    </node>
+    <node id="POL-HANDOVER">
+      <data key="zh">实际交权</data>
+      <data key="en">effective relinquishment and transfer of control</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="POL-ORDER">
+      <data key="zh">政治秩序</data>
+      <data key="en">the operative pattern of political relations</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-ACCUM">
+      <data key="zh">科技累积</data>
+      <data key="en">earlier achievements entering later construction</data>
+      <data key="domain">复制与传递</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-CALC">
+      <data key="zh">真实物质计算</data>
+      <data key="en">physical execution of a computation</data>
+      <data key="domain">组合与现实生成</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-CHAIN">
+      <data key="zh">实际生产链</data>
+      <data key="en">a chain of actual participation in producing successors</data>
+      <data key="domain">组合与现实生成</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-COSCALC">
+      <data key="zh">广义的宇宙计算</data>
+      <data key="en">physical processes yielding results usable in later generation</data>
+      <data key="domain">元生成与宇宙结构</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-DETERM">
+      <data key="zh">强科技决定论</data>
+      <data key="en">the thesis that technology determines long-run historical direction</data>
+      <data key="domain">进化与能力</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-DIGITAL">
+      <data key="zh">数字智能</data>
+      <data key="en">problem-solving capacity implemented through executable digital instructions</data>
+      <data key="domain">主体与智能</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-FULLHIST">
+      <data key="zh">全历史观</data>
+      <data key="en">a unified history of generation before and beyond humanity</data>
+      <data key="domain">跨学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-MULTI">
+      <data key="zh">泛源涌现性</data>
+      <data key="en">the possibility of multiple origins for one technique</data>
+      <data key="domain">组合与现实生成</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-QUAL">
+      <data key="zh">生产资格</data>
+      <data key="en">a manufacturing function a qualified producer can perform</data>
+      <data key="domain">组合与现实生成</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-REFLECT">
+      <data key="zh">智能科技体系</data>
+      <data key="en">problem solvers externalizing and revising their own methods</data>
+      <data key="domain">主体与智能</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-SELFKNOW">
+      <data key="zh">宇宙的自我认识</data>
+      <data key="en">a universe coming to know itself through internally generated inquirers</data>
+      <data key="domain">解蔽与知识</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-SELFREF">
+      <data key="zh">科技生成的自指关系</data>
+      <data key="en">technology shaping the generation of further technology</data>
+      <data key="domain">组合与现实生成</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-TECH">
+      <data key="zh">技术</data>
+      <data key="en">a procedure for accomplishing a concrete task</data>
+      <data key="domain">组合与现实生成</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PRODUCT">
+      <data key="zh">生成物</data>
+      <data key="en">the outcome of a particular generative process</data>
+      <data key="domain">组合与现实生成</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="RES-PATH-MAP">
+      <data key="zh">跨层路径相容性</data>
+      <data key="en">agreement between mapped paths and the target process</data>
+      <data key="domain">跨学科概念</data>
+      <data key="revision">1</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="RES-PRINCIPAL">
+      <data key="zh">主下集</data>
+      <data key="en">all tasks implied by a single task in a fixed order</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="SURVIVAL-SUBJECT">
+      <data key="zh">存续主体</data>
+      <data key="en">subject of survival evaluation</data>
+      <data key="domain">目的与存续</data>
+      <data key="revision">1</data>
+      <data key="label">本批审定用名</data>
+    </node>
+    <node id="TECHCORE">
+      <data key="zh">科技核</data>
+      <data key="en">TechCore</data>
+      <data key="domain">本体与存在</data>
+      <data key="revision">4</data>
+      <data key="label">研究用名</data>
+    </node>
+    <node id="TEL-TEND">
+      <data key="zh">目的性</data>
+      <data key="en">orientation of an agent's activity toward an end</data>
+      <data key="domain">目的与存续</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="TRANSMIT">
+      <data key="zh">传递</data>
+      <data key="en">the conveyance of generative content</data>
+      <data key="domain">复制与传递</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="UNVEIL">
+      <data key="zh">解蔽</data>
+      <data key="en">the acquisition of specific knowledge through actual processes</data>
+      <data key="domain">解蔽与知识</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="ARTIFACT">
+      <data key="zh">技术物</data>
+      <data key="en">a concrete object produced through a generative specification</data>
+      <data key="domain">组合与现实生成</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="AX-ONT-0">
+      <data key="zh">本体根公设</data>
+      <data key="en">the root postulate about fundamental ontological identity</data>
+      <data key="domain">本体与存在</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="COPY">
+      <data key="zh">副本</data>
+      <data key="en">a material realization of a TechCore</data>
+      <data key="domain">本体与存在</data>
+      <data key="revision">4</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="CORE-CLOSED">
+      <data key="zh">生成闭合集</data>
+      <data key="en">a set closed under admissible generation operations</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="CORE-COMPOSE">
+      <data key="zh">现实组合</data>
+      <data key="en">an evidenced combination carried out in the world</data>
+      <data key="domain">组合与现实生成</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="CORE-PROCESS">
+      <data key="zh">过程科技核</data>
+      <data key="en">a qualifying procedure that functions as a core</data>
+      <data key="domain">组合与现实生成</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="CORE-SLICE">
+      <data key="zh">共同报告切片</data>
+      <data key="en">a cross-version reporting domain with a verified bridge</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="DIRECTED-EVOLUTION">
+      <data key="zh">定向进化</data>
+      <data key="en">heritable search directed toward extending generative capacity</data>
+      <data key="domain">进化与能力</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="ECON-COPROD">
+      <data key="zh">科技核的共同生产者地位</data>
+      <data key="en">the TechCore's role as a contributor to joint production</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="ECON-EXTEND">
+      <data key="zh">拓展生成能力的效率</data>
+      <data key="en">efficiency of developing transferable new capabilities</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="ECON-NOACCOUNT">
+      <data key="zh">科技无账户</data>
+      <data key="en">a productive method with no provision for its continuation</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="ECON-RENEW">
+      <data key="zh">再生产已有能力的效率</data>
+      <data key="en">efficiency of preparing an independent successor</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="ECON-SURPLUS">
+      <data key="zh">剩余产能</data>
+      <data key="en">productive capacity available for discretionary use</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="ECON-WEALTH">
+      <data key="zh">根本财富</data>
+      <data key="en">generative capacities a technological complex can sustain</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="GEN-ORGANIZE">
+      <data key="zh">组织自身进化的能力</data>
+      <data key="en">a lineage's ability to keep improving how it evolves and pass that ability on to its successors</data>
+      <data key="domain">进化与能力</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="HIS-FIELD">
+      <data key="zh">技本历史学</data>
+      <data key="en">Jiben History</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">定名</data>
+    </node>
+    <node id="HIS-RECURGAIN">
+      <data key="zh">生成能力的递归升级</data>
+      <data key="en">improving how a lineage gains new abilities and passing that improvement on</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="INT-AGG">
+      <data key="zh">集合生成智能</data>
+      <data key="en">aggregate generative intelligence</data>
+      <data key="domain">主体与智能</data>
+      <data key="revision">4</data>
+      <data key="label">研究用名</data>
+    </node>
+    <node id="JBT">
+      <data key="zh">技本论</data>
+      <data key="en">Jiben Theory</data>
+      <data key="domain">本体与存在</data>
+      <data key="revision">2</data>
+      <data key="label">研究用名</data>
+    </node>
+    <node id="M13-RECEIPT">
+      <data key="zh">实际批次收据</data>
+      <data key="en">a sealed record of a valid batch of actual events</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="MAT-COMB">
+      <data key="zh">有限视界组合能力</data>
+      <data key="en">performance available after a bounded number of actual combinations</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="MAT-ROB">
+      <data key="zh">鲁棒当前能力集</data>
+      <data key="en">the common part of current capability sets across disturbances</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="N-DOMAIN">
+      <data key="zh">可达赋值域</data>
+      <data key="en">reachable assignment domain</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">研究用名</data>
+    </node>
+    <node id="N-GENASSIGN">
+      <data key="zh">生成侧赋值</data>
+      <data key="en">generative-side assignment</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">研究用名</data>
+    </node>
+    <node id="N-SET">
+      <data key="zh">科技核集合</data>
+      <data key="en">set of TechCores</data>
+      <data key="domain">本体与存在</data>
+      <data key="revision">2</data>
+      <data key="label">研究用名</data>
+    </node>
+    <node id="OGT-SIG">
+      <data key="zh">O–G–T 有类型三轴签名</data>
+      <data key="en">O–G–T Typed Tri-Axial Signature</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">研究用名</data>
+    </node>
+    <node id="ORDINARY">
+      <data key="zh">普通科技核</data>
+      <data key="en">a TechCore assessed under the ordinary generation criteria</data>
+      <data key="domain">本体与存在</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="OUT-LINE">
+      <data key="zh">谱系</data>
+      <data key="en">a history connected by actual transmission and uptake</data>
+      <data key="domain">复制与传递</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="OUT-NONCORE">
+      <data key="zh">非科技核</data>
+      <data key="en">a contingent realization lacking reproducible generative organization</data>
+      <data key="domain">本体与存在</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="OUT-TEMPLATE">
+      <data key="zh">物质范本</data>
+      <data key="en">a physical exemplar needed to transmit a property</data>
+      <data key="domain">复制与传递</data>
+      <data key="revision">1</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PERSISTENCE">
+      <data key="zh">持续性</data>
+      <data key="en">continuation of evolution through time</data>
+      <data key="domain">进化与能力</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PHI-FIELD">
+      <data key="zh">技本哲学</data>
+      <data key="en">Jiben Philosophy</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">定名</data>
+    </node>
+    <node id="PR-CODE">
+      <data key="zh">无损数字传承</data>
+      <data key="en">lossless transfer of encoded problem-solving states</data>
+      <data key="domain">复制与传递</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-INNOV">
+      <data key="zh">持续创新（新能力义）</data>
+      <data key="en">acquisition, after every finite cutoff, of capabilities beyond the means available at that cutoff</data>
+      <data key="domain">进化与能力</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-INORGANIC">
+      <data key="zh">定理科技体系</data>
+      <data key="en">inorganic structures and processes attained under initial rules</data>
+      <data key="domain">元生成与宇宙结构</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-LIFE">
+      <data key="zh">生命科技体系</data>
+      <data key="en">capabilities reconstructed through biological inheritance</data>
+      <data key="domain">复制与传递</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-POSSIBLE">
+      <data key="zh">宇宙自体科技全集</data>
+      <data key="en">the full range of techniques a universe permits</data>
+      <data key="domain">元生成与宇宙结构</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-RETURN">
+      <data key="zh">加速回报</data>
+      <data key="en">increasing gains in capability per unit of elapsed time</data>
+      <data key="domain">进化与能力</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-SCALE">
+      <data key="zh">标尺性</data>
+      <data key="en">using technology to compare capabilities across systems</data>
+      <data key="domain">进化与能力</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-SURVCAP">
+      <data key="zh">存续能力</data>
+      <data key="en">what a subject can mobilize before a threat arrives</data>
+      <data key="domain">目的与存续</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-TRUTH">
+      <data key="zh">真值的确定</data>
+      <data key="en">settlement of a proposition's truth through actual computation</data>
+      <data key="domain">解蔽与知识</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-UBIQ">
+      <data key="zh">普遍存在性</data>
+      <data key="en">the presence of generative order beyond human activity</data>
+      <data key="domain">本体与存在</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-ULINE">
+      <data key="zh">宇宙谱系的延续</data>
+      <data key="en">continuation through actual generation and inheritance between universes</data>
+      <data key="domain">元生成与宇宙结构</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="REALIZATION-SYSTEM">
+      <data key="zh">物质实现系统</data>
+      <data key="en">a physical system supporting realization</data>
+      <data key="domain">载体与组织</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="ROOTCORE">
+      <data key="zh">根核</data>
+      <data key="en">the initial ground of generation</data>
+      <data key="domain">元生成与宇宙结构</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="STRICT-UPGRADE">
+      <data key="zh">严格科技升级</data>
+      <data key="en">a strict extension of causal capability under fixed constraints</data>
+      <data key="domain">进化与能力</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="SUBJECT">
+      <data key="zh">主体性</data>
+      <data key="en">agency in selecting and renewing conditions of realization</data>
+      <data key="domain">主体与智能</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="SURVIVAL">
+      <data key="zh">存续</data>
+      <data key="en">survival of the same subject</data>
+      <data key="domain">目的与存续</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="SYS-ONTOLOGY">
+      <data key="zh">科技本体主义</data>
+      <data key="en">the position that the TechCore is the sole fundamental ontological kind</data>
+      <data key="domain">本体与存在</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="TRANSMISSION-CLOSURE">
+      <data key="zh">传递封闭</data>
+      <data key="en">closure to transmission</data>
+      <data key="domain">复制与传递</data>
+      <data key="revision">1</data>
+      <data key="label">本批审定用名</data>
+    </node>
+    <node id="TYPE">
+      <data key="zh">科技核类型</data>
+      <data key="en">a class of realizations sharing one generative specification</data>
+      <data key="domain">本体与存在</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="UGME">
+      <data key="zh">科技核协作统一母方程</data>
+      <data key="en">Unified Generative Master Equation</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">研究用名</data>
+    </node>
+    <node id="ULTIMATE-AIM">
+      <data key="zh">终极目的</data>
+      <data key="en">ultimate purpose</data>
+      <data key="domain">目的与存续</data>
+      <data key="revision">1</data>
+      <data key="label">本批审定用名</data>
+    </node>
+    <node id="ACTUAL">
+      <data key="zh">实际生成</data>
+      <data key="en">the relation of first attainment between an event, an ordinary TechCore and a universe</data>
+      <data key="domain">组合与现实生成</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="AX-GEN-0">
+      <data key="zh">因果生成根公设</data>
+      <data key="en">the root requirement of a causal path for every actual history</data>
+      <data key="domain">元生成与宇宙结构</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="CALL-ACCESS">
+      <data key="zh">可调用性</data>
+      <data key="en">the ability to invoke a capability under stated conditions</data>
+      <data key="domain">组合与现实生成</data>
+      <data key="revision">1</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="CALL-EVENT">
+      <data key="zh">实际调用</data>
+      <data key="en">an evidenced invocation in a task</data>
+      <data key="domain">组合与现实生成</data>
+      <data key="revision">1</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="CARRIER-WHOLE">
+      <data key="zh">载体</data>
+      <data key="en">carrier</data>
+      <data key="domain">载体与组织</data>
+      <data key="revision">1</data>
+      <data key="label">本批审定用名</data>
+    </node>
+    <node id="CLOSURE">
+      <data key="zh">形式闭包</data>
+      <data key="en">closure under specified operations</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="CORE-ELIGIBLE">
+      <data key="zh">召回资格</data>
+      <data key="en">having the complete basis for reconstruction</data>
+      <data key="domain">解蔽与知识</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="CORE-ROOTINV">
+      <data key="zh">构成性继承</data>
+      <data key="en">retention of root invariants in a derived core</data>
+      <data key="domain">复制与传递</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="CORE-TOKEN">
+      <data key="zh">实例角色</data>
+      <data key="en">the role of a realization of an ordinary TechCore in a task</data>
+      <data key="domain">本体与存在</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="ECON-DIRECT">
+      <data key="zh">全额直投科技</data>
+      <data key="en">allocating all discretionary productive capacity directly to technology</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="FSD">
+      <data key="zh">寿命严格一阶随机占优</data>
+      <data key="en">strict first-order stochastic dominance of lifetimes</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="JOINT-GUARANTEES">
+      <data key="zh">联合保障集</data>
+      <data key="en">set of jointly attainable survival guarantees</data>
+      <data key="domain">目的与存续</data>
+      <data key="revision">1</data>
+      <data key="label">本批审定用名</data>
+    </node>
+    <node id="LINEAGE-INDEPENDENCE">
+      <data key="zh">独立发展谱系</data>
+      <data key="en">independently developing lineage</data>
+      <data key="domain">复制与传递</data>
+      <data key="revision">1</data>
+      <data key="label">本批审定用名</data>
+    </node>
+    <node id="LINEAGE-MERGER">
+      <data key="zh">谱系融合</data>
+      <data key="en">lineage merger</data>
+      <data key="domain">复制与传递</data>
+      <data key="revision">1</data>
+      <data key="label">本批审定用名</data>
+    </node>
+    <node id="LINEAGE-SURVIVAL">
+      <data key="zh">谱系存续概率</data>
+      <data key="en">lineage survival probability</data>
+      <data key="domain">目的与存续</data>
+      <data key="revision">1</data>
+      <data key="label">本批审定用名</data>
+    </node>
+    <node id="M13-COUNT">
+      <data key="zh">实际批次计数测度</data>
+      <data key="en">a counting measure on realized batch times and marks</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">1</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="M13-NEW">
+      <data key="zh">批次新增核型数</data>
+      <data key="en">the number of previously unseen types in one batch</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="MAT-DENS">
+      <data key="zh">鲁棒升级下密度</data>
+      <data key="en">the supremum over policies of the worst-case lower frequency of strict upgrades</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="MAT-WEAK">
+      <data key="zh">弱持续进化能力</data>
+      <data key="en">the capacity for infinitely many feasible upgrades</data>
+      <data key="domain">进化与能力</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="METAGENESIS">
+      <data key="zh">元生成</data>
+      <data key="en">meta-generation</data>
+      <data key="domain">元生成与宇宙结构</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="N-CONTROL">
+      <data key="zh">控制</data>
+      <data key="en">control</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">研究用名</data>
+    </node>
+    <node id="N-REALASSIGN">
+      <data key="zh">实现侧赋值</data>
+      <data key="en">realization-side assignment</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">研究用名</data>
+    </node>
+    <node id="ONT-SINGLEROOT">
+      <data key="zh">单根性</data>
+      <data key="en">dependence on one actual generative origin</data>
+      <data key="domain">元生成与宇宙结构</data>
+      <data key="revision">1</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="OUT-AUTO">
+      <data key="zh">行动自主性</data>
+      <data key="en">control over the grounds of one’s own action</data>
+      <data key="domain">主体与智能</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="OUT-COMPETE">
+      <data key="zh">宇宙间竞争</data>
+      <data key="en">universes constraining each other’s access to conditions of survival</data>
+      <data key="domain">元生成与宇宙结构</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="OUT-CONT">
+      <data key="zh">生成继承主体的历时同一性</data>
+      <data key="en">continuity of a subject through generative inheritance</data>
+      <data key="domain">主体与智能</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="OUT-EXTEND">
+      <data key="zh">谱系生成能力严格拓展</data>
+      <data key="en">strict expansion of the tasks a lineage can accomplish</data>
+      <data key="domain">进化与能力</data>
+      <data key="revision">1</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="OUT-HAZARD">
+      <data key="zh">分期条件终止风险</data>
+      <data key="en">chance of irreversible termination conditional on survival to a period</data>
+      <data key="domain">目的与存续</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="OUT-HETERO">
+      <data key="zh">他组织</data>
+      <data key="en">organization of a solver by another intelligent subject</data>
+      <data key="domain">主体与智能</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="OUT-TELO">
+      <data key="zh">自体科技子集</data>
+      <data key="en">all ordinary cores a given subject can generate</data>
+      <data key="domain">解蔽与知识</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="OUT-UNSET">
+      <data key="zh">真值未定</data>
+      <data key="en">a formed proposition whose truth has yet to be settled</data>
+      <data key="domain">解蔽与知识</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PERPETUAL-EXISTENCE">
+      <data key="zh">永续存在</data>
+      <data key="en">continued existence without irreversible termination</data>
+      <data key="domain">目的与存续</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-BALANCE">
+      <data key="zh">存续得失的对称性</data>
+      <data key="en">opposite effects offsetting survival gains and losses</data>
+      <data key="domain">目的与存续</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-CONSIST">
+      <data key="zh">整体自洽性</data>
+      <data key="en">consistency across domains under one root</data>
+      <data key="domain">本体与存在</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-EXPAND">
+      <data key="zh">永续扩张</data>
+      <data key="en">how a universe extends its history and makes use of resources</data>
+      <data key="domain">元生成与宇宙结构</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-FREEZE">
+      <data key="zh">初始公理冻结</data>
+      <data key="en">the continuing validity of a universe's initial rules</data>
+      <data key="domain">元生成与宇宙结构</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-IMM">
+      <data key="zh">永生概率</data>
+      <data key="en">probability that termination never occurs</data>
+      <data key="domain">目的与存续</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-LAYERS">
+      <data key="zh">五层科技体系</data>
+      <data key="en">five ways of generating, preserving and transmitting technology</data>
+      <data key="domain">组合与现实生成</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-MAKE">
+      <data key="zh">制造</data>
+      <data key="en">material production of an artifact</data>
+      <data key="domain">组合与现实生成</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-REALIZED">
+      <data key="zh">宇宙现象科技全集</data>
+      <data key="en">the ordinary types realized over a universe's entire history</data>
+      <data key="domain">解蔽与知识</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-VALUER">
+      <data key="zh">自然选择的价值理性</data>
+      <data key="en">differences in survival prospects shaping inherited outcomes</data>
+      <data key="domain">目的与存续</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-VIRTUAL">
+      <data key="zh">科技的虚拟存在</data>
+      <data key="en">reproducibility across physical systems</data>
+      <data key="domain">本体与存在</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-WINDOW">
+      <data key="zh">整段风险下界</data>
+      <data key="en">a common positive lower bound on termination risk over a fixed time window</data>
+      <data key="domain">目的与存续</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PRIMORDIAL-INTELLIGENCE">
+      <data key="zh">原初智能</data>
+      <data key="en">primordial intelligence</data>
+      <data key="domain">主体与智能</data>
+      <data key="revision">1</data>
+      <data key="label">本批审定用名</data>
+    </node>
+    <node id="REPLICATE">
+      <data key="zh">复制</data>
+      <data key="en">the production of another realization of a specification</data>
+      <data key="domain">复制与传递</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="RES-DEPLOY">
+      <data key="zh">活部署</data>
+      <data key="en">entry into the next stage while the subject remains alive</data>
+      <data key="domain">目的与存续</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="RES-FAMILY">
+      <data key="zh">家庭成功（谱系生产）</data>
+      <data key="en">joint qualification of a batch of successors under a single parent</data>
+      <data key="domain">进化与能力</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="RES-LIVE">
+      <data key="zh">活态</data>
+      <data key="en">state summarizing a surviving system for its next transition</data>
+      <data key="domain">目的与存续</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="RES-REMAINDER">
+      <data key="zh">局部退出后的整体存续余项</data>
+      <data key="en">joint probability that the whole survives and the local unit has been lost</data>
+      <data key="domain">跨学科概念</data>
+      <data key="revision">1</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="RES-TAIL">
+      <data key="zh">余生损失界</data>
+      <data key="en">upper bound on the probability of surviving a horizon but dying later</data>
+      <data key="domain">目的与存续</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="RES-TRANSFER">
+      <data key="zh">跨实现系统复验</data>
+      <data key="en">retesting a relation across implementation systems</data>
+      <data key="domain">跨学科概念</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="ROOT-COPY">
+      <data key="zh">根核副本</data>
+      <data key="en">a local material realization of the root TechCore</data>
+      <data key="domain">本体与存在</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="SELF-UNFOLDING">
+      <data key="zh">自我展开</data>
+      <data key="en">the actual history of generation from the initial ground</data>
+      <data key="domain">元生成与宇宙结构</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="STOCK">
+      <data key="zh">现实库存</data>
+      <data key="en">what remains in stock at a given time</data>
+      <data key="domain">解蔽与知识</data>
+      <data key="revision">4</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="SURVIVAL-AIM">
+      <data key="zh">存续目的</data>
+      <data key="en">the aim of survival</data>
+      <data key="domain">目的与存续</data>
+      <data key="revision">1</data>
+      <data key="label">本批审定用名</data>
+    </node>
+    <node id="SURVIVAL-ASSURANCE">
+      <data key="zh">存续保障量</data>
+      <data key="en">survival assurance</data>
+      <data key="domain">目的与存续</data>
+      <data key="revision">1</data>
+      <data key="label">本批审定用名</data>
+    </node>
+    <node id="SYS-STUDIES">
+      <data key="zh">技本学</data>
+      <data key="en">the disciplines grounded in Jiben Theory</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="TCA">
+      <data key="zh">科技核代数</data>
+      <data key="en">the algebra of TechCore composition and generation</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="TEL-AWARE">
+      <data key="zh">目的意识</data>
+      <data key="en">intelligence directed at the agent's own survival</data>
+      <data key="domain">主体与智能</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="AX-TOT-0">
+      <data key="zh">总公理</data>
+      <data key="en">the general axiom of cosmic self-unfolding</data>
+      <data key="domain">元生成与宇宙结构</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="CARRIER-COMMUNITY">
+      <data key="zh">载体群落</data>
+      <data key="en">carrier community</data>
+      <data key="domain">载体与组织</data>
+      <data key="revision">1</data>
+      <data key="label">本批审定用名</data>
+    </node>
+    <node id="CARRIER-IDENTITY">
+      <data key="zh">载体的历时同一性</data>
+      <data key="en">identity of a carrier over time</data>
+      <data key="domain">载体与组织</data>
+      <data key="revision">1</data>
+      <data key="label">本批审定用名</data>
+    </node>
+    <node id="CARRIER-REPRODUCTION">
+      <data key="zh">繁衍</data>
+      <data key="en">reproduction through the generation of successors</data>
+      <data key="domain">复制与传递</data>
+      <data key="revision">1</data>
+      <data key="label">本批审定用名</data>
+    </node>
+    <node id="CORE-CONSERVE">
+      <data key="zh">完整保守扩张</data>
+      <data key="en">a rule extension preserving and reflecting all old-domain consequences</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="CORE-NOVEL">
+      <data key="zh">系统相对新颖性</data>
+      <data key="en">novelty relative to a fixed system closure</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="DIRECTIONAL-COVERAGE">
+      <data key="zh">有方向的覆盖倍数</data>
+      <data key="en">directional coverage factor</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">1</data>
+      <data key="label">本批审定用名</data>
+    </node>
+    <node id="HIST">
+      <data key="zh">累计解蔽史</data>
+      <data key="en">the cumulative history of attained ordinary TechCore types</data>
+      <data key="domain">解蔽与知识</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="INDIVIDUAL-AGENT">
+      <data key="zh">智能载体</data>
+      <data key="en">intelligent carrier</data>
+      <data key="domain">载体与组织</data>
+      <data key="revision">2</data>
+      <data key="label">本批审定用名</data>
+    </node>
+    <node id="INTELLIGENCE-REPRODUCTION">
+      <data key="zh">智能的再生产</data>
+      <data key="en">reproduction of intelligence</data>
+      <data key="domain">主体与智能</data>
+      <data key="revision">1</data>
+      <data key="label">本批审定用名</data>
+    </node>
+    <node id="JIBEN-CORE-UNFOLDING">
+      <data key="zh">技本·核展论</data>
+      <data key="en">Jiben Core-Unfolding Theory</data>
+      <data key="domain">元生成与宇宙结构</data>
+      <data key="revision">3</data>
+      <data key="label">研究用名</data>
+    </node>
+    <node id="LINEAGE-REALIZATION">
+      <data key="zh">初始支系接续比例</data>
+      <data key="en">continuation fraction of initial branches</data>
+      <data key="domain">目的与存续</data>
+      <data key="revision">1</data>
+      <data key="label">本批审定用名</data>
+    </node>
+    <node id="MAT-POS">
+      <data key="zh">正率持续进化能力</data>
+      <data key="en">the capacity to guarantee a positive long-run lower frequency of upgrades</data>
+      <data key="domain">进化与能力</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="MAT-WIT">
+      <data key="zh">正永久值的函数见证</data>
+      <data key="en">a bounded function certifying positive survival forever under one policy</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="MET-FIRSTGEN">
+      <data key="zh">首次生成</data>
+      <data key="en">the first qualifying occurrence under a fixed identity rule</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="N-REPLICATOR">
+      <data key="zh">科技核复制子</data>
+      <data key="en">TechCore replicator</data>
+      <data key="domain">复制与传递</data>
+      <data key="revision">3</data>
+      <data key="label">研究用名</data>
+    </node>
+    <node id="NONAUTONOMOUS-CARRIER">
+      <data key="zh">非自主载体</data>
+      <data key="en">nonautonomous carrier</data>
+      <data key="domain">载体与组织</data>
+      <data key="revision">1</data>
+      <data key="label">本批审定用名</data>
+    </node>
+    <node id="ONT-ORIGIN">
+      <data key="zh">粒子同源</data>
+      <data key="en">a shared constitutive origin of particles</data>
+      <data key="domain">元生成与宇宙结构</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="OUT-INNOV">
+      <data key="zh">持续创新</data>
+      <data key="en">repeated realization of new generative specifications</data>
+      <data key="domain">进化与能力</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="OUT-PHENO">
+      <data key="zh">现象科技子集</data>
+      <data key="en">ordinary core types actually generated by a subject</data>
+      <data key="domain">解蔽与知识</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PERPETUAL-AIM">
+      <data key="zh">永续存在目的</data>
+      <data key="en">the aim of perpetual existence</data>
+      <data key="domain">目的与存续</data>
+      <data key="revision">1</data>
+      <data key="label">本批审定用名</data>
+    </node>
+    <node id="PR-ATTR">
+      <data key="zh">科技八大属性</data>
+      <data key="en">eight properties examined along three axes</data>
+      <data key="domain">本体与存在</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-COALITION">
+      <data key="zh">探索项目的可选集价值</data>
+      <data key="en">the supremum of perpetual survival probabilities attainable with a given menu of research projects</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-COMPOSABLE">
+      <data key="zh">科技的可组合性</data>
+      <data key="en">the possibility of posing composition across domains</data>
+      <data key="domain">组合与现实生成</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-GAP">
+      <data key="zh">存续差距</data>
+      <data key="en">weighted distance below an attainable best survival curve</data>
+      <data key="domain">目的与存续</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-REBUILD">
+      <data key="zh">宇宙的自我重构</data>
+      <data key="en">a universe reshaping its own structures under fixed rules</data>
+      <data key="domain">组合与现实生成</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="RES-RISK">
+      <data key="zh">累计致命风险</data>
+      <data key="en">sum of conditional probabilities of irreversible loss across periods</data>
+      <data key="domain">目的与存续</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="RES-SAFE">
+      <data key="zh">保护集合</data>
+      <data key="en">live states from which survival can be secured with probability one</data>
+      <data key="domain">目的与存续</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="TEF">
+      <data key="zh">目的—存续评价泛函族</data>
+      <data key="en">Telos Evaluation Functionals</data>
+      <data key="domain">目的与存续</data>
+      <data key="revision">3</data>
+      <data key="label">研究用名</data>
+    </node>
+    <node id="AXIOM-SYSTEM">
+      <data key="zh">科技核公理体系</data>
+      <data key="en">Axiomatic System of the TechCore</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">研究用名</data>
+    </node>
+    <node id="CARRIER-CALL">
+      <data key="zh">智能载体调用</data>
+      <data key="en">invocation by an intelligent carrier</data>
+      <data key="domain">组合与现实生成</data>
+      <data key="revision">2</data>
+      <data key="label">本批审定用名</data>
+    </node>
+    <node id="CARRIER-CONSTITUENT">
+      <data key="zh">智能载体构成核</data>
+      <data key="en">constituent TechCore of an intelligent carrier</data>
+      <data key="domain">载体与组织</data>
+      <data key="revision">2</data>
+      <data key="label">本批审定用名</data>
+    </node>
+    <node id="CARRIER-CORE">
+      <data key="zh">智能载体科技核</data>
+      <data key="en">intelligent carrier TechCore</data>
+      <data key="domain">载体与组织</data>
+      <data key="revision">2</data>
+      <data key="label">本批审定用名</data>
+    </node>
+    <node id="DRC">
+      <data key="zh">TEF 定向实现能力</data>
+      <data key="en">Directed Realization Capacity</data>
+      <data key="domain">主体与智能</data>
+      <data key="revision">3</data>
+      <data key="label">原译</data>
+    </node>
+    <node id="GAIN">
+      <data key="zh">智能载体能力增量</data>
+      <data key="en">capability gain of an intelligent carrier</data>
+      <data key="domain">载体与组织</data>
+      <data key="revision">4</data>
+      <data key="label">本批审定用名</data>
+    </node>
+    <node id="GEN-COOP">
+      <data key="zh">协作科技核</data>
+      <data key="en">cooperative TechCore</data>
+      <data key="domain">载体与组织</data>
+      <data key="revision">3</data>
+      <data key="label">研究用名</data>
+    </node>
+    <node id="GROUP">
+      <data key="zh">智能载体群落</data>
+      <data key="en">intelligent carrier community</data>
+      <data key="domain">载体与组织</data>
+      <data key="revision">3</data>
+      <data key="label">本批审定用名</data>
+    </node>
+    <node id="HIS-DETACH">
+      <data key="zh">离域</data>
+      <data key="en">retaining inherited capabilities beyond the reach of old constraints</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="HIS-INVERT">
+      <data key="zh">生成次序与再生产次序倒置</data>
+      <data key="en">a later creation increasingly shaping how the next generation of its creators is formed</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="HIS-SYMB">
+      <data key="zh">合生</data>
+      <data key="en">formation of a continuable whole through mutual dependence</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="INTELLIGENCE-STOCK">
+      <data key="zh">智能存量</data>
+      <data key="en">stock of intelligence</data>
+      <data key="domain">主体与智能</data>
+      <data key="revision">3</data>
+      <data key="label">本批审定用名</data>
+    </node>
+    <node id="OUT-REUSE">
+      <data key="zh">新核回用</data>
+      <data key="en">using newly obtained cores in subsequent innovation</data>
+      <data key="domain">进化与能力</data>
+      <data key="revision">1</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-BODY">
+      <data key="zh">科技体</data>
+      <data key="en">technological complex</data>
+      <data key="domain">载体与组织</data>
+      <data key="revision">3</data>
+      <data key="label">研究用名</data>
+    </node>
+    <node id="PR-CROSS">
+      <data key="zh">跨智能载体继承</data>
+      <data key="en">inheritance across intelligent carriers</data>
+      <data key="domain">复制与传递</data>
+      <data key="revision">3</data>
+      <data key="label">本批审定用名</data>
+    </node>
+    <node id="PR-FEED">
+      <data key="zh">智能载体内反馈</data>
+      <data key="en">feedback within an intelligent carrier</data>
+      <data key="domain">复制与传递</data>
+      <data key="revision">3</data>
+      <data key="label">本批审定用名</data>
+    </node>
+    <node id="PR-SELECT">
+      <data key="zh">智能载体间选择</data>
+      <data key="en">selection among intelligent carriers</data>
+      <data key="domain">复制与传递</data>
+      <data key="revision">3</data>
+      <data key="label">本批审定用名</data>
+    </node>
+    <node id="PR-SHARE">
+      <data key="zh">探索项目的次序平均贡献</data>
+      <data key="en">a project's average marginal contribution across menu orderings</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="SOC-COORD">
+      <data key="zh">一体化（群落）</data>
+      <data key="en">development of effective coordination within a community</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="SOC-ORG">
+      <data key="zh">有机化（群落）</data>
+      <data key="en">development of complementary roles within a community</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="T0">
+      <data key="zh">目的根公设</data>
+      <data key="en">the selected telic persistence-evaluation postulate</data>
+      <data key="domain">目的与存续</data>
+      <data key="revision">3</data>
+      <data key="label">研究用名</data>
+    </node>
+    <node id="TCE">
+      <data key="zh">技本经济学</data>
+      <data key="en">Jiben Economics</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">3</data>
+      <data key="label">定名</data>
+    </node>
+    <node id="TOOL-CORE">
+      <data key="zh">工具科技核</data>
+      <data key="en">a TechCore used as a tool in a specified task</data>
+      <data key="domain">载体与组织</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="ECON-VALUE">
+      <data key="zh">群落经济价值</data>
+      <data key="en">the contribution of a capability to a community after feasible adaptation</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="GEN-INTER">
+      <data key="zh">跨代递归</data>
+      <data key="en">successors acquiring the ability to revise the mechanism through which they were trained and selected</data>
+      <data key="domain">主体与智能</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="OBJECTIVE">
+      <data key="zh">终极目的函数</data>
+      <data key="en">the probability criterion for perpetual cosmic existence</data>
+      <data key="domain">目的与存续</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PHI-GROUP-KNOW">
+      <data key="zh">群落知识</data>
+      <data key="en">knowledge a group can check and use collectively</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-COSMIC">
+      <data key="zh">科技宇宙化</data>
+      <data key="en">rebuilding independent problem solvers beyond the range of their species of origin</data>
+      <data key="domain">主体与智能</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="PR-INSTITUTION">
+      <data key="zh">制度</data>
+      <data key="en">a reproducible mechanism of human coordination</data>
+      <data key="domain">跨学科概念</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="RES-BUDGET">
+      <data key="zh">无新核回用的准备进度预算</data>
+      <data key="en">bound on cumulative preparation without reuse of later core types</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="RES-REUSE-COUNT">
+      <data key="zh">回用新核型数</data>
+      <data key="en">number of distinct new core types actually reused for later capabilities</data>
+      <data key="domain">数学与方法</data>
+      <data key="revision">2</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="SOC-BEAR">
+      <data key="zh">组织持续承载</data>
+      <data key="en">organizational capacity to rebuild cooperation after disruption</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="SOC-FIELD">
+      <data key="zh">技本社会学</data>
+      <data key="en">Jiben Sociology</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">3</data>
+      <data key="label">定名</data>
+    </node>
+    <node id="SOC-LEARN">
+      <data key="zh">智能化（群落）</data>
+      <data key="en">development of collective problem solving</data>
+      <data key="domain">学科概念</data>
+      <data key="revision">3</data>
+      <data key="label">释义</data>
+    </node>
+    <node id="UNIVERSE-GAIN">
+      <data key="zh">宇宙 T₀ 增益</data>
+      <data key="en">gain in the universe’s probability of perpetual existence</data>
+      <data key="domain">目的与存续</data>
+      <data key="revision">4</data>
+      <data key="label">本批审定用名</data>
+    </node>
+    <node id="STOCK-VALUE">
+      <data key="zh">智能存量的统一度量</data>
+      <data key="en">common scalar measure of the stock of intelligence</data>
+      <data key="domain">主体与智能</data>
+      <data key="revision">3</data>
+      <data key="label">本批审定用名</data>
+    </node>
+    <edge id="e1" source="GENERATION" target="CAP">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e2" source="GENERATION" target="COMBINE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e3" source="IDENTITY" target="CORE-CLCARD">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e4" source="CORE-DISPOSE" target="CORE-LIFT">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e5" source="REACH" target="CORE-LIFT">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e6" source="GENERATION" target="CORE-STORE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e7" source="IDENTITY" target="CORE-VERSION">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e8" source="CORE-OCC" target="CORE-WITNESS">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e9" source="STATE-CHANGE" target="EVOLUTION">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e10" source="INTEL" target="GEN-HIER">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e11" source="GENERATION" target="GEN-RECUR">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e12" source="PURPOSE" target="GOAL-AWARENESS">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e13" source="GENERATION" target="HIS-LOCAL">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e14" source="IDENTITY" target="HIS-REDISC">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e15" source="INTEL" target="INT-UNIT">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e16" source="INTEL" target="LOCAL-INTELLIGENCE-INDEX">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e17" source="MAT-DOWN" target="MAT-CLOSED">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e18" source="IDENTITY" target="MAT-INITVAL">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e19" source="MAT-CARD" target="MAT-NOW">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e20" source="MAT-DOWN" target="MAT-NOW">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e21" source="N-PLATFORM" target="N-ASSIGN">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e22" source="N-PLATFORM" target="N-COMPAT">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e23" source="PR-ENDOW" target="OUT-DELIVERY">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e24" source="PURPOSE" target="OUT-END">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e25" source="PURPOSE" target="OUT-MEANS">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e26" source="IDENTITY" target="OUT-MULTI">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e27" source="IDENTITY" target="OUT-NOVEL">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e28" source="GENERATION" target="OUT-SUFF">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e29" source="PURPOSE" target="OUT-TOOL">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e30" source="POL-POWER" target="POL-CORRUPT">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e31" source="OUT-REP" target="POL-COSMIC">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e32" source="REACH" target="POL-DOMAIN">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e33" source="POL-POWER" target="POL-DUAL">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e34" source="POL-POWER" target="POL-FIELD">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e35" source="POL-POWER" target="POL-HANDOVER">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e36" source="POL-POWER" target="POL-ORDER">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e37" source="GENERATION" target="PR-ACCUM">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e38" source="GENERATION" target="PR-CALC">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e39" source="PR-EXEC" target="PR-CHAIN">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e40" source="GENERATION" target="PR-COSCALC">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e41" source="PR-DIRSOURCE" target="PR-DETERM">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e42" source="INTEL" target="PR-DIGITAL">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e43" source="GENERATION" target="PR-FULLHIST">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e44" source="IDENTITY" target="PR-MULTI">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e45" source="PR-EXEC" target="PR-QUAL">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e46" source="INTEL" target="PR-REFLECT">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e47" source="INTEL" target="PR-SELFKNOW">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e48" source="GENERATION" target="PR-SELFREF">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e49" source="KNOW" target="PR-TECH">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e50" source="GENERATION" target="PRODUCT">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e51" source="RES-STATE-MAP" target="RES-PATH-MAP">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e52" source="MAT-DOWN" target="RES-PRINCIPAL">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e53" source="IDENTITY" target="SURVIVAL-SUBJECT">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e54" source="KNOW" target="TECHCORE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e55" source="PURPOSE" target="TEL-TEND">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e56" source="KNOW" target="TRANSMIT">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e57" source="GENERATION" target="UNVEIL">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e58" source="PRODUCT" target="ARTIFACT">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e59" source="TECHCORE" target="ARTIFACT">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e60" source="TECHCORE" target="AX-ONT-0">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e61" source="IDENTITY" target="COPY">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e62" source="TECHCORE" target="COPY">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e63" source="CORE-CLCARD" target="CORE-CLOSED">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e64" source="CORE-ANCHOR" target="CORE-COMPOSE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e65" source="CORE-WITNESS" target="CORE-COMPOSE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e66" source="TECHCORE" target="CORE-PROCESS">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e67" source="CORE-VERSION" target="CORE-SLICE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e68" source="CAP" target="DIRECTED-EVOLUTION">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e69" source="EVOLUTION" target="DIRECTED-EVOLUTION">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e70" source="TECHCORE" target="ECON-COPROD">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e71" source="CAP" target="ECON-EXTEND">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e72" source="TECHCORE" target="ECON-NOACCOUNT">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e73" source="CAP" target="ECON-RENEW">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e74" source="CAP" target="ECON-SURPLUS">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e75" source="CAP" target="ECON-WEALTH">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e76" source="EVOLUTION" target="GEN-ORGANIZE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e77" source="TRANSMIT" target="GEN-ORGANIZE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e78" source="TECHCORE" target="HIS-FIELD">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e79" source="CAP" target="HIS-RECURGAIN">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e80" source="INT-UNIT" target="INT-AGG">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e81" source="TECHCORE" target="JBT">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e82" source="CORE-OCC" target="M13-RECEIPT">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e83" source="CORE-WITNESS" target="M13-RECEIPT">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e84" source="COMBINE" target="MAT-COMB">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e85" source="MAT-NOW" target="MAT-COMB">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e86" source="MAT-NOW" target="MAT-ROB">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e87" source="N-ASSIGN" target="N-DOMAIN">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e88" source="N-ASSIGN" target="N-GENASSIGN">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e89" source="N-PLATFORM" target="N-SET">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e90" source="TECHCORE" target="N-SET">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e91" source="TECHCORE" target="OGT-SIG">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e92" source="TECHCORE" target="ORDINARY">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e93" source="TRANSMIT" target="OUT-LINE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e94" source="TECHCORE" target="OUT-NONCORE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e95" source="TRANSMIT" target="OUT-TEMPLATE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e96" source="EVOLUTION" target="PERSISTENCE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e97" source="TECHCORE" target="PHI-FIELD">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e98" source="TRANSMIT" target="PR-CODE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e99" source="CAP" target="PR-INNOV">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e100" source="PR-COSCALC" target="PR-INORGANIC">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e101" source="EVOLUTION" target="PR-LIFE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e102" source="TECHCORE" target="PR-POSSIBLE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e103" source="CAP" target="PR-RETURN">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e104" source="CAP" target="PR-SCALE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e105" source="CAP" target="PR-SURVCAP">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e106" source="PR-CALC" target="PR-TRUTH">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e107" source="TECHCORE" target="PR-UBIQ">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e108" source="GENERATION" target="PR-ULINE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e109" source="TRANSMIT" target="PR-ULINE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e110" source="TECHCORE" target="REALIZATION-SYSTEM">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e111" source="TECHCORE" target="ROOTCORE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e112" source="CAP" target="STRICT-UPGRADE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e113" source="TECHCORE" target="SUBJECT">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e114" source="SURVIVAL-SUBJECT" target="SURVIVAL">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e115" source="TECHCORE" target="SYS-ONTOLOGY">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e116" source="TRANSMIT" target="TRANSMISSION-CLOSURE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e117" source="IDENTITY" target="TYPE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e118" source="TECHCORE" target="TYPE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e119" source="TECHCORE" target="UGME">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e120" source="OUT-END" target="ULTIMATE-AIM">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e121" source="CORE-ANCHOR" target="ACTUAL">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e122" source="CORE-WITNESS" target="ACTUAL">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e123" source="GENERATION" target="ACTUAL">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e124" source="IDENTITY" target="ACTUAL">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e125" source="ORDINARY" target="ACTUAL">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e126" source="GENERATION" target="AX-GEN-0">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e127" source="ROOTCORE" target="AX-GEN-0">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e128" source="REALIZATION-SYSTEM" target="CALL-ACCESS">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e129" source="REALIZATION-SYSTEM" target="CALL-EVENT">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e130" source="COPY" target="CARRIER-WHOLE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e131" source="IDENTITY" target="CARRIER-WHOLE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e132" source="CORE-CLOSED" target="CLOSURE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e133" source="CORE-STORE" target="CORE-ELIGIBLE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e134" source="REALIZATION-SYSTEM" target="CORE-ELIGIBLE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e135" source="ROOTCORE" target="CORE-ROOTINV">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e136" source="ORDINARY" target="CORE-TOKEN">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e137" source="ECON-SURPLUS" target="ECON-DIRECT">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e138" source="SURVIVAL" target="FSD">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e139" source="M14-EXEC" target="JOINT-GUARANTEES">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e140" source="SURVIVAL" target="JOINT-GUARANTEES">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e141" source="OUT-LINE" target="LINEAGE-INDEPENDENCE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e142" source="OUT-LINE" target="LINEAGE-MERGER">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e143" source="OUT-LINE" target="LINEAGE-SURVIVAL">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e144" source="SURVIVAL" target="LINEAGE-SURVIVAL">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e145" source="M13-RECEIPT" target="M13-COUNT">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e146" source="IDENTITY" target="M13-NEW">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e147" source="M13-RECEIPT" target="M13-NEW">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e148" source="STRICT-UPGRADE" target="MAT-DENS">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e149" source="STRICT-UPGRADE" target="MAT-WEAK">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e150" source="ROOTCORE" target="METAGENESIS">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e151" source="N-DOMAIN" target="N-CONTROL">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e152" source="N-ASSIGN" target="N-REALASSIGN">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e153" source="N-DOMAIN" target="N-REALASSIGN">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e154" source="ROOTCORE" target="ONT-SINGLEROOT">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e155" source="SUBJECT" target="OUT-AUTO">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e156" source="SURVIVAL" target="OUT-COMPETE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e157" source="SUBJECT" target="OUT-CONT">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e158" source="CAP" target="OUT-EXTEND">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e159" source="OUT-LINE" target="OUT-EXTEND">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e160" source="SURVIVAL" target="OUT-HAZARD">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e161" source="INTEL" target="OUT-HETERO">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e162" source="SUBJECT" target="OUT-HETERO">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e163" source="GENERATION" target="OUT-TELO">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e164" source="ORDINARY" target="OUT-TELO">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e165" source="PR-TRUTH" target="OUT-UNSET">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e166" source="SURVIVAL" target="PERPETUAL-EXISTENCE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e167" source="PR-PAIR" target="PR-BALANCE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e168" source="SURVIVAL" target="PR-BALANCE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e169" source="ROOTCORE" target="PR-CONSIST">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e170" source="SURVIVAL" target="PR-EXPAND">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e171" source="ROOTCORE" target="PR-FREEZE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e172" source="SURVIVAL" target="PR-IMM">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e173" source="PR-DIGITAL" target="PR-LAYERS">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e174" source="PR-INORGANIC" target="PR-LAYERS">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e175" source="PR-LIFE" target="PR-LAYERS">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e176" source="PR-REFLECT" target="PR-LAYERS">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e177" source="ROOTCORE" target="PR-LAYERS">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e178" source="ARTIFACT" target="PR-MAKE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e179" source="IDENTITY" target="PR-REALIZED">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e180" source="ORDINARY" target="PR-REALIZED">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e181" source="EVOLUTION" target="PR-VALUER">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e182" source="SURVIVAL" target="PR-VALUER">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e183" source="IDENTITY" target="PR-VIRTUAL">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e184" source="REALIZATION-SYSTEM" target="PR-VIRTUAL">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e185" source="SURVIVAL" target="PR-WINDOW">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e186" source="INTEL" target="PRIMORDIAL-INTELLIGENCE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e187" source="ORDINARY" target="PRIMORDIAL-INTELLIGENCE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e188" source="COPY" target="REPLICATE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e189" source="SURVIVAL" target="RES-DEPLOY">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e190" source="REALIZATION-SYSTEM" target="RES-FAMILY">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e191" source="SURVIVAL" target="RES-LIVE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e192" source="SURVIVAL" target="RES-REMAINDER">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e193" source="SURVIVAL" target="RES-TAIL">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e194" source="REALIZATION-SYSTEM" target="RES-TRANSFER">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e195" source="COPY" target="ROOT-COPY">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e196" source="ROOTCORE" target="ROOT-COPY">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e197" source="GENERATION" target="SELF-UNFOLDING">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e198" source="ROOTCORE" target="SELF-UNFOLDING">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e199" source="REALIZATION-SYSTEM" target="STOCK">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e200" source="PURPOSE" target="SURVIVAL-AIM">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e201" source="SURVIVAL" target="SURVIVAL-AIM">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e202" source="SURVIVAL" target="SURVIVAL-ASSURANCE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e203" source="JBT" target="SYS-STUDIES">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e204" source="OUT-LINE" target="TCA">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e205" source="TECHCORE" target="TCA">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e206" source="INTEL" target="TEL-AWARE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e207" source="SURVIVAL" target="TEL-AWARE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e208" source="ROOTCORE" target="AX-TOT-0">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e209" source="SELF-UNFOLDING" target="AX-TOT-0">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e210" source="CARRIER-WHOLE" target="CARRIER-COMMUNITY">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e211" source="CARRIER-WHOLE" target="CARRIER-IDENTITY">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e212" source="IDENTITY" target="CARRIER-IDENTITY">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e213" source="CARRIER-WHOLE" target="CARRIER-REPRODUCTION">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e214" source="OUT-LINE" target="CARRIER-REPRODUCTION">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e215" source="CLOSURE" target="CORE-CONSERVE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e216" source="CLOSURE" target="CORE-NOVEL">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e217" source="JOINT-GUARANTEES" target="DIRECTIONAL-COVERAGE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e218" source="ACTUAL" target="HIST">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e219" source="TYPE" target="HIST">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e220" source="CARRIER-WHOLE" target="INDIVIDUAL-AGENT">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e221" source="COMBINE" target="INDIVIDUAL-AGENT">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e222" source="GOAL-AWARENESS" target="INDIVIDUAL-AGENT">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e223" source="INTEL" target="INDIVIDUAL-AGENT">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e224" source="TECHCORE" target="INDIVIDUAL-AGENT">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e225" source="CARRIER-WHOLE" target="INTELLIGENCE-REPRODUCTION">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e226" source="COPY" target="INTELLIGENCE-REPRODUCTION">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e227" source="INTEL" target="INTELLIGENCE-REPRODUCTION">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e228" source="SELF-UNFOLDING" target="JIBEN-CORE-UNFOLDING">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e229" source="TECHCORE" target="JIBEN-CORE-UNFOLDING">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e230" source="LINEAGE-SURVIVAL" target="LINEAGE-REALIZATION">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e231" source="MAT-DENS" target="MAT-POS">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e232" source="PR-IMM" target="MAT-WIT">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e233" source="ACTUAL" target="MET-FIRSTGEN">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e234" source="IDENTITY" target="MET-FIRSTGEN">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e235" source="REPLICATE" target="N-REPLICATOR">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e236" source="TECHCORE" target="N-REPLICATOR">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e237" source="CARRIER-WHOLE" target="NONAUTONOMOUS-CARRIER">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e238" source="GOAL-AWARENESS" target="NONAUTONOMOUS-CARRIER">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e239" source="ROOT-COPY" target="ONT-ORIGIN">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e240" source="ACTUAL" target="OUT-INNOV">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e241" source="TYPE" target="OUT-INNOV">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e242" source="ACTUAL" target="OUT-PHENO">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e243" source="ORDINARY" target="OUT-PHENO">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e244" source="TYPE" target="OUT-PHENO">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e245" source="PERPETUAL-EXISTENCE" target="PERPETUAL-AIM">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e246" source="SURVIVAL-AIM" target="PERPETUAL-AIM">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e247" source="PHI-NEUTRAL" target="PR-ATTR">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e248" source="PR-AUTON" target="PR-ATTR">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e249" source="PR-CONSIST" target="PR-ATTR">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e250" source="PR-INVAR" target="PR-ATTR">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e251" source="PR-MULTI" target="PR-ATTR">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e252" source="PR-SCALE" target="PR-ATTR">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e253" source="PR-UBIQ" target="PR-ATTR">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e254" source="SUBJECT" target="PR-ATTR">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e255" source="PR-IMM" target="PR-COALITION">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e256" source="PR-CONSIST" target="PR-COMPOSABLE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e257" source="PR-IMM" target="PR-GAP">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e258" source="SURVIVAL" target="PR-GAP">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e259" source="PR-FREEZE" target="PR-REBUILD">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e260" source="OUT-HAZARD" target="RES-RISK">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e261" source="RES-LIVE" target="RES-SAFE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e262" source="SURVIVAL" target="RES-SAFE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e263" source="SURVIVAL-AIM" target="TEF">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e264" source="AX-TOT-0" target="AXIOM-SYSTEM">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e265" source="CALL-EVENT" target="CARRIER-CALL">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e266" source="INDIVIDUAL-AGENT" target="CARRIER-CALL">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e267" source="INDIVIDUAL-AGENT" target="CARRIER-CONSTITUENT">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e268" source="TECHCORE" target="CARRIER-CONSTITUENT">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e269" source="COMBINE" target="CARRIER-CORE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e270" source="INDIVIDUAL-AGENT" target="CARRIER-CORE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e271" source="INTEL" target="DRC">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e272" source="SURVIVAL" target="DRC">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e273" source="TEF" target="DRC">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e274" source="CAP" target="GAIN">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e275" source="INDIVIDUAL-AGENT" target="GAIN">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e276" source="INDIVIDUAL-AGENT" target="GEN-COOP">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e277" source="TECHCORE" target="GEN-COOP">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e278" source="CARRIER-COMMUNITY" target="GROUP">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e279" source="INDIVIDUAL-AGENT" target="GROUP">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e280" source="CAP" target="HIS-DETACH">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e281" source="INDIVIDUAL-AGENT" target="HIS-DETACH">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e282" source="INDIVIDUAL-AGENT" target="HIS-INVERT">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e283" source="INDIVIDUAL-AGENT" target="HIS-SYMB">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e284" source="CARRIER-COMMUNITY" target="INTELLIGENCE-STOCK">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e285" source="CARRIER-WHOLE" target="INTELLIGENCE-STOCK">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e286" source="COPY" target="INTELLIGENCE-STOCK">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e287" source="INTEL" target="INTELLIGENCE-STOCK">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e288" source="OUT-LINE" target="INTELLIGENCE-STOCK">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e289" source="OUT-INNOV" target="OUT-REUSE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e290" source="TECHCORE" target="OUT-REUSE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e291" source="INDIVIDUAL-AGENT" target="PR-BODY">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e292" source="TECHCORE" target="PR-BODY">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e293" source="INDIVIDUAL-AGENT" target="PR-CROSS">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e294" source="TRANSMIT" target="PR-CROSS">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e295" source="INDIVIDUAL-AGENT" target="PR-FEED">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e296" source="INDIVIDUAL-AGENT" target="PR-SELECT">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e297" source="PR-COALITION" target="PR-SHARE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e298" source="INDIVIDUAL-AGENT" target="SOC-COORD">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e299" source="INDIVIDUAL-AGENT" target="SOC-ORG">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e300" source="PERPETUAL-AIM" target="T0">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e301" source="ULTIMATE-AIM" target="T0">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e302" source="INDIVIDUAL-AGENT" target="TCE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e303" source="TECHCORE" target="TCE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e304" source="INDIVIDUAL-AGENT" target="TOOL-CORE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e305" source="TECHCORE" target="TOOL-CORE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e306" source="CAP" target="ECON-VALUE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e307" source="GROUP" target="ECON-VALUE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e308" source="GEN-COOP" target="GEN-INTER">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e309" source="TRANSMIT" target="GEN-INTER">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e310" source="M14-EXEC" target="OBJECTIVE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e311" source="PR-IMM" target="OBJECTIVE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e312" source="T0" target="OBJECTIVE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e313" source="GROUP" target="PHI-GROUP-KNOW">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e314" source="INTEL" target="PR-COSMIC">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e315" source="PR-CROSS" target="PR-COSMIC">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e316" source="GEN-COOP" target="PR-INSTITUTION">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e317" source="OUT-REUSE" target="RES-BUDGET">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e318" source="OUT-REUSE" target="RES-REUSE-COUNT">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e319" source="TYPE" target="RES-REUSE-COUNT">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e320" source="GROUP" target="SOC-BEAR">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e321" source="GROUP" target="SOC-FIELD">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e322" source="GROUP" target="SOC-LEARN">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e323" source="OBJECTIVE" target="UNIVERSE-GAIN">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e324" source="INTELLIGENCE-STOCK" target="STOCK-VALUE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+    <edge id="e325" source="UNIVERSE-GAIN" target="STOCK-VALUE">
+      <data key="relation">isPrerequisiteFor</data>
+    </edge>
+  </graph>
+</graphml>
