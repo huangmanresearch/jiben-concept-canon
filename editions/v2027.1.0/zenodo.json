@@ -1,0 +1,62 @@
+{
+  "id": 25886406,
+  "doi": "10.5281/zenodo.25886406",
+  "conceptdoi": "10.5281/zenodo.25497179",
+  "state": "done",
+  "metadata": {
+    "title": "Jiben Theory Concept Canon / 技本论概念正典",
+    "version": "2027.1.0",
+    "publication_date": "2027-01-02",
+    "access_right": "open",
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "creators": [
+      {
+        "name": "Huang, Man"
+      }
+    ]
+  },
+  "files": [
+    {
+      "key": "JBT-00001273_技本论概念正典_2027.1.0_ZH-EN.md",
+      "size": 1070268,
+      "checksum": "md5:a56c98cbc0b210f2328652aba8465a46"
+    },
+    {
+      "key": "JBT-00001273_技本论概念正典_2027.1.0_ZH-EN.pdf",
+      "size": 2270954,
+      "checksum": "md5:938649d9e61c332199377ad56cc507f8"
+    },
+    {
+      "key": "JBT-00001273_技本论概念正典_2027.1.0_ZH-EN_README.md",
+      "size": 2181,
+      "checksum": "md5:ecda3c576121e43cb8c358fd643a39dc"
+    },
+    {
+      "key": "JBT-00001273_技本论概念正典_2027.1.0_ZH-EN_SHA256SUMS.txt",
+      "size": 888,
+      "checksum": "md5:311e8478ec27b67e0b2ba63482ebbd3e"
+    },
+    {
+      "key": "JBT-00001273_技本论概念正典_2027.1.0_ZH-EN_concepts.csv",
+      "size": 85848,
+      "checksum": "md5:4e55818a34fc60f2cbf00ce20fca0eb0"
+    },
+    {
+      "key": "JBT-00001273_技本论概念正典_2027.1.0_ZH-EN_concepts.graphml",
+      "size": 149994,
+      "checksum": "md5:420d15bea9ebd90c69b2859c488e5c8a"
+    },
+    {
+      "key": "JBT-00001273_技本论概念正典_2027.1.0_ZH-EN_concepts.jsonl",
+      "size": 990021,
+      "checksum": "md5:293dc5d9f78c9446a81a50cf3b0ee344"
+    },
+    {
+      "key": "JBT-00001273_技本论概念正典_2027.1.0_ZH-EN_relations.csv",
+      "size": 13152,
+      "checksum": "md5:505d6c3820ccc3593b471f446bf0a234"
+    }
+  ]
+}

@@ -6,10 +6,10 @@ authors:
   - family-names: Huang
     given-names: Man
     orcid: "https://orcid.org/0009-0003-3809-5105"
-version: "3.0.0"
-doi: "10.5281/zenodo.25796729"
-date-released: 2026-12-30
-url: "https://zenodo.org/records/25796729"
+version: "2027.1.0"
+doi: "10.5281/zenodo.25886406"
+date-released: 2027-01-02
+url: "https://zenodo.org/records/25886406"
 license: CC-BY-4.0
 repository-code: "https://github.com/huangmanresearch/jiben-concept-canon"
 preferred-citation:
@@ -19,9 +19,9 @@ preferred-citation:
     - family-names: Huang
       given-names: Man
       orcid: "https://orcid.org/0009-0003-3809-5105"
-  edition: "3.0.0"
-  year: 2026
+  edition: "2027.1.0"
+  year: 2027
   publisher:
     name: Zenodo
-  doi: "10.5281/zenodo.25796729"
-  url: "https://zenodo.org/records/25796729"
+  doi: "10.5281/zenodo.25886406"
+  url: "https://zenodo.org/records/25886406"
